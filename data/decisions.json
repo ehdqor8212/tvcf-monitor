@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T17:01:28.106399+09:00",
-  "count": 309,
-  "x_count": 1130,
+  "updated_at": "2026-11-30T10:01:54.907843+09:00",
+  "count": 310,
+  "x_count": 1132,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2084,6 +2084,13 @@
       "status": "maybe",
       "matched_name": "네파",
       "updated_at": "2026-11-27T17:04:21.955621+09:00",
+      "auto": true
+    },
+    "한국가스안전공사": {
+      "display_name": "한국가스안전공사",
+      "status": "o",
+      "matched_name": "한국가스안전공사",
+      "updated_at": "2026-11-30T10:01:54.902082+09:00",
       "auto": true
     }
   },
@@ -8819,6 +8826,18 @@
       "advertiser": "넷플릭스서비시스코리아",
       "status": "x",
       "updated_at": "2026-11-29T17:01:28.102091+09:00",
+      "auto": true
+    },
+    "1035450": {
+      "advertiser": "장스푸드",
+      "status": "x",
+      "updated_at": "2026-11-30T10:01:54.898202+09:00",
+      "auto": true
+    },
+    "1035449": {
+      "advertiser": "KBS",
+      "status": "x",
+      "updated_at": "2026-11-30T10:01:54.900904+09:00",
       "auto": true
     }
   }
