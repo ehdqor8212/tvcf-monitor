@@ -1,5 +1,52 @@
 [
   {
+    "ad_id": "1035511",
+    "prefix": "bi1117",
+    "url": "https://tvcf.co.kr/play/bi1117-1035511",
+    "card_title": "맛있는 60계치킨인기 신메뉴! 크크크 골드 CF 대공개! 15s",
+    "onair": "11.30",
+    "registered_short": "11.30",
+    "brand": "맛있는 60계치킨",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "맛있는 60계치킨",
+    "advertiser_code": "4327158",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035510",
+        "url": "https://tvcf.co.kr/play/ai2106-1035510",
+        "brand": "맛있는 60계치킨",
+        "campaign": null,
+        "card_title": "맛있는 60계치킨인기 신메뉴! 크크크 골드 CF 대공개! 30s"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-11-30T17:06:28.489263+09:00"
+  },
+  {
+    "ad_id": "1035456",
+    "prefix": "ai1566",
+    "url": "https://tvcf.co.kr/play/ai1566-1035456",
+    "card_title": "롯데마트12월에도 통크게! '통큰데이' Coming Soon",
+    "onair": "11.28",
+    "registered_short": "11.30",
+    "brand": "롯데마트",
+    "campaign": null,
+    "registered_date": "2026-11-28",
+    "media_type": "공중파",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "롯데마트",
+    "advertiser_code": "C000007425",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489302+09:00"
+  },
+  {
     "ad_id": "1035450",
     "prefix": "ai2509",
     "url": "https://tvcf.co.kr/play/ai2509-1035450",
@@ -36,6 +83,44 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-30T10:01:54.838736+09:00"
+  },
+  {
+    "ad_id": "1035494",
+    "prefix": "ai1948",
+    "url": "https://tvcf.co.kr/play/ai1948-1035494",
+    "card_title": "하나은행하나의 연금이 격차를 만든다(IRP)",
+    "onair": "11.27",
+    "registered_short": "11.30",
+    "brand": "하나은행",
+    "campaign": null,
+    "registered_date": "2026-11-27",
+    "media_type": "케이블",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "하나은행",
+    "advertiser_code": "C000001399",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489288+09:00"
+  },
+  {
+    "ad_id": "1035472",
+    "prefix": "ai1724",
+    "url": "https://tvcf.co.kr/play/ai1724-1035472",
+    "card_title": "SK텔레콤관객석 0번의 그녀, 김구라도 놀란 레전드 콘서트 괴담",
+    "onair": "11.27",
+    "registered_short": "11.30",
+    "brand": "SK텔레콤",
+    "campaign": null,
+    "registered_date": "2026-11-27",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "sk텔레콤",
+    "advertiser_code": "C000003568",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489298+09:00"
   },
   {
     "ad_id": "1035447",
@@ -529,6 +614,25 @@
     "collected_at": "2026-11-26T17:03:17.073159+09:00"
   },
   {
+    "ad_id": "1035487",
+    "prefix": "bi1871",
+    "url": "https://tvcf.co.kr/play/bi1871-1035487",
+    "card_title": "리니지 클래식트리아, 운명을 훔친 도적",
+    "onair": "11.25",
+    "registered_short": "11.30",
+    "brand": "리니지 클래식",
+    "campaign": null,
+    "registered_date": "2026-11-25",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "NC소프트",
+    "advertiser_code": "C000006034",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489290+09:00"
+  },
+  {
     "ad_id": "1035370",
     "prefix": "ai2701",
     "url": "https://tvcf.co.kr/play/ai2701-1035370",
@@ -726,6 +830,34 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-11-25T10:02:40.456507+09:00"
+  },
+  {
+    "ad_id": "1035418",
+    "prefix": "ai1184",
+    "url": "https://tvcf.co.kr/play/ai1184-1035418",
+    "card_title": "파리바게뜨#PLAY윈터팝 겨울을 팝하게ㅣ본",
+    "onair": "11.24",
+    "registered_short": "11.30",
+    "brand": "파리바게뜨",
+    "campaign": null,
+    "registered_date": "2026-11-24",
+    "media_type": "디지털(인터넷)",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "파리크라상",
+    "advertiser_code": "C000001390",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035420",
+        "url": "https://tvcf.co.kr/play/ai2206-1035420",
+        "brand": "파리바게뜨",
+        "campaign": null,
+        "card_title": "파리바게뜨#PLAY윈터팝 겨울을 팝하게ㅣ본"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-11-30T17:06:28.489300+09:00"
   },
   {
     "ad_id": "1035082",
@@ -14864,6 +14996,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-08-24T17:06:38.416889+09:00"
+  },
+  {
+    "ad_id": "1035483",
+    "prefix": "bi1836",
+    "url": "https://tvcf.co.kr/play/bi1836-1035483",
+    "card_title": "모두의카드매일 타는 대중교통, 이제는 더 많이 돌려받으세요! #모두의카드",
+    "onair": "08.21",
+    "registered_short": "11.30",
+    "brand": "모두의카드",
+    "campaign": null,
+    "registered_date": "2026-08-21",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "대한민국정부",
+    "advertiser_code": "C000017020",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489279+09:00"
   },
   {
     "ad_id": "1027963",
@@ -30226,6 +30377,34 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-07-02T10:06:05.042593+09:00"
+  },
+  {
+    "ad_id": "1035454",
+    "prefix": "ai1544",
+    "url": "https://tvcf.co.kr/play/ai1544-1035454",
+    "card_title": "틴더갸루",
+    "onair": "07.01",
+    "registered_short": "11.30",
+    "brand": "틴더",
+    "campaign": null,
+    "registered_date": "2026-07-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "틴더코리아",
+    "advertiser_code": "C000099817",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035455",
+        "url": "https://tvcf.co.kr/play/bi1555-1035455",
+        "brand": "틴더",
+        "campaign": null,
+        "card_title": "틴더우라메뉴"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-11-30T17:06:28.489286+09:00"
   },
   {
     "ad_id": "1034925",
@@ -49959,6 +50138,25 @@
     "collected_at": "2026-05-21T17:03:59.384287+09:00"
   },
   {
+    "ad_id": "1035467",
+    "prefix": "bi1678",
+    "url": "https://tvcf.co.kr/play/bi1678-1035467",
+    "card_title": "넥슨NYPC 2026",
+    "onair": "05.01",
+    "registered_short": "11.30",
+    "brand": "넥슨",
+    "campaign": null,
+    "registered_date": "2026-05-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": "넥슨",
+    "advertiser_code": "C000010247",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489294+09:00"
+  },
+  {
     "ad_id": "1023856",
     "prefix": "ai1561",
     "url": "https://tvcf.co.kr/play/ai1561-1023856",
@@ -51264,6 +51462,25 @@
     "collected_at": "2026-06-08T17:10:09.673386+09:00"
   },
   {
+    "ad_id": "1035479",
+    "prefix": "bi1792",
+    "url": "https://tvcf.co.kr/play/bi1792-1035479",
+    "card_title": "푸르지오브랜드 필름",
+    "onair": "04.01",
+    "registered_short": "11.30",
+    "brand": "푸르지오",
+    "campaign": null,
+    "registered_date": "2026-04-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "아파트/건설",
+    "sub_categories": [],
+    "advertiser": "대우건설",
+    "advertiser_code": "C000002010",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489292+09:00"
+  },
+  {
     "ad_id": "1033165",
     "prefix": "bi1653",
     "url": "https://tvcf.co.kr/play/bi1653-1033165",
@@ -51695,6 +51912,41 @@
     "collected_at": "2026-05-22T12:05:21.605298+09:00"
   },
   {
+    "ad_id": "1035475",
+    "prefix": "bi1757",
+    "url": "https://tvcf.co.kr/play/bi1757-1035475",
+    "card_title": "테라 제로 0.00테라 제로 A",
+    "onair": "03.01",
+    "registered_short": "11.30",
+    "brand": "테라 제로 0.00",
+    "campaign": null,
+    "registered_date": "2026-03-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "음료/기호식품",
+    "sub_categories": [],
+    "advertiser": "하이트진로",
+    "advertiser_code": "C000010454",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035478",
+        "url": "https://tvcf.co.kr/play/ai1781-1035478",
+        "brand": "테라 제로 0.00",
+        "campaign": null,
+        "card_title": "테라 제로 0.00테라 제로 B"
+      },
+      {
+        "ad_id": "1035477",
+        "url": "https://tvcf.co.kr/play/bi1779-1035477",
+        "brand": "테라 제로 0.00",
+        "campaign": null,
+        "card_title": "테라 제로 0.00테라 제로 C"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-11-30T17:06:28.489277+09:00"
+  },
+  {
     "ad_id": "1020482",
     "prefix": "ai2825",
     "url": "https://tvcf.co.kr/play/ai2825-1020482",
@@ -51976,6 +52228,34 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-07T10:04:02.123698+09:00"
+  },
+  {
+    "ad_id": "1035482",
+    "prefix": "ai1825",
+    "url": "https://tvcf.co.kr/play/ai1825-1035482",
+    "card_title": "KB금융그룹2026 동계올림픽 범퍼 – 피겨",
+    "onair": "02.01",
+    "registered_short": "11.30",
+    "brand": "KB금융그룹",
+    "campaign": null,
+    "registered_date": "2026-02-01",
+    "media_type": "케이블",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "KB금융그룹",
+    "advertiser_code": "C000010144",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035481",
+        "url": "https://tvcf.co.kr/play/bi1814-1035481",
+        "brand": "KB금융그룹",
+        "campaign": null,
+        "card_title": "KB금융그룹2026 동계올림픽 범퍼 – 컬링"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-11-30T17:06:28.489273+09:00"
   },
   {
     "ad_id": "1033243",
@@ -52315,6 +52595,25 @@
     "collected_at": "2026-08-12T10:04:21.178294+09:00"
   },
   {
+    "ad_id": "1035484",
+    "prefix": "ai1847",
+    "url": "https://tvcf.co.kr/play/ai1847-1035484",
+    "card_title": "KB금융그룹2026년 신년사",
+    "onair": "01.02",
+    "registered_short": "11.30",
+    "brand": "KB금융그룹",
+    "campaign": null,
+    "registered_date": "2026-01-02",
+    "media_type": "이벤트",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "KB금융그룹",
+    "advertiser_code": "C000010144",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489281+09:00"
+  },
+  {
     "ad_id": "1020483",
     "prefix": "bi2836",
     "url": "https://tvcf.co.kr/play/bi2836-1020483",
@@ -52595,6 +52894,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-09-17T10:10:54.907631+09:00"
+  },
+  {
+    "ad_id": "1035480",
+    "prefix": "ai2803",
+    "url": "https://tvcf.co.kr/play/ai2803-1035480",
+    "card_title": "KB금융그룹2026 달력 행사 영상",
+    "onair": "2025.12.01",
+    "registered_short": "11.30",
+    "brand": "KB금융그룹",
+    "campaign": null,
+    "registered_date": "2025-12-01",
+    "media_type": "이벤트",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "KB금융그룹",
+    "advertiser_code": "C000010144",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-11-30T17:06:28.489284+09:00"
   },
   {
     "ad_id": "1025124",
@@ -55039,6 +55357,90 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-18T17:03:57.073978+09:00"
+  },
+  {
+    "ad_id": "1035462",
+    "prefix": "ai1623",
+    "url": "https://tvcf.co.kr/play/ai1623-1035462",
+    "card_title": "삼성 갤럭시Quick Share – Social – Dog",
+    "onair": "08.01",
+    "registered_short": "11.30",
+    "brand": "삼성 갤럭시",
+    "campaign": null,
+    "registered_date": null,
+    "media_type": null,
+    "main_category": null,
+    "sub_categories": [],
+    "advertiser": "삼성전자",
+    "advertiser_code": "C000001257",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035466",
+        "url": "https://tvcf.co.kr/play/ai1667-1035466",
+        "brand": "삼성 갤럭시 Z 폴드8",
+        "campaign": null,
+        "card_title": "삼성 갤럭시 Z 폴드8Quick Share – Cat"
+      },
+      {
+        "ad_id": "1035461",
+        "url": "https://tvcf.co.kr/play/bi1612-1035461",
+        "brand": "삼성 갤럭시",
+        "campaign": null,
+        "card_title": "삼성 갤럭시Smart Switch – Wireless"
+      },
+      {
+        "ad_id": "1035463",
+        "url": "https://tvcf.co.kr/play/bi1634-1035463",
+        "brand": "삼성 갤럭시 Z 폴드8",
+        "campaign": null,
+        "card_title": "삼성 갤럭시 Z 폴드8Smart Switch – Social – Expanded Transferable Data"
+      },
+      {
+        "ad_id": "1035468",
+        "url": "https://tvcf.co.kr/play/ai1689-1035468",
+        "brand": "삼성 갤럭시 S26 울트라",
+        "campaign": null,
+        "card_title": "삼성 갤럭시 S26 울트라Quick Share – Dog (Global)"
+      },
+      {
+        "ad_id": "1035464",
+        "url": "https://tvcf.co.kr/play/ai1645-1035464",
+        "brand": "삼성 갤럭시 Z 폴드8",
+        "campaign": null,
+        "card_title": "삼성 갤럭시 Z 폴드8Smart Switch – Social – QR Scan"
+      },
+      {
+        "ad_id": "1035465",
+        "url": "https://tvcf.co.kr/play/bi1656-1035465",
+        "brand": "삼성 갤럭시 Z 폴드8",
+        "campaign": null,
+        "card_title": "삼성 갤럭시 Z 폴드8Quick Share – Dog"
+      },
+      {
+        "ad_id": "1035459",
+        "url": "https://tvcf.co.kr/play/bi1599-1035459",
+        "brand": "삼성 갤럭시",
+        "campaign": null,
+        "card_title": "삼성 갤럭시Smart Switch – More Data"
+      },
+      {
+        "ad_id": "1035460",
+        "url": "https://tvcf.co.kr/play/ai2601-1035460",
+        "brand": "삼성 갤럭시",
+        "campaign": null,
+        "card_title": "삼성 갤럭시Quick Share – Social – Cat"
+      },
+      {
+        "ad_id": "1035458",
+        "url": "https://tvcf.co.kr/play/ai1588-1035458",
+        "brand": "삼성 갤럭시 S26 울트라",
+        "campaign": null,
+        "card_title": "삼성 갤럭시 S26 울트라Quick Share – Cat (Global)"
+      }
+    ],
+    "variant_count": 10,
+    "collected_at": "2026-11-30T17:06:28.489296+09:00"
   },
   {
     "ad_id": "1033020",

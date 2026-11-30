@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T10:01:54.907843+09:00",
+  "updated_at": "2026-11-30T17:06:28.580266+09:00",
   "count": 310,
-  "x_count": 1132,
+  "x_count": 1142,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -8838,6 +8838,66 @@
       "advertiser": "KBS",
       "status": "x",
       "updated_at": "2026-11-30T10:01:54.900904+09:00",
+      "auto": true
+    },
+    "1035511": {
+      "advertiser": "맛있는 60계치킨",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.550272+09:00",
+      "auto": true
+    },
+    "1035482": {
+      "advertiser": "KB금융그룹",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.552997+09:00",
+      "auto": true
+    },
+    "1035483": {
+      "advertiser": "대한민국정부",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.555674+09:00",
+      "auto": true
+    },
+    "1035484": {
+      "advertiser": "KB금융그룹",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.558319+09:00",
+      "auto": true
+    },
+    "1035480": {
+      "advertiser": "KB금융그룹",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.560967+09:00",
+      "auto": true
+    },
+    "1035454": {
+      "advertiser": "틴더코리아",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.563610+09:00",
+      "auto": true
+    },
+    "1035494": {
+      "advertiser": "하나은행",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.566250+09:00",
+      "auto": true
+    },
+    "1035487": {
+      "advertiser": "NC소프트",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.568914+09:00",
+      "auto": true
+    },
+    "1035479": {
+      "advertiser": "대우건설",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.571577+09:00",
+      "auto": true
+    },
+    "1035418": {
+      "advertiser": "파리크라상",
+      "status": "x",
+      "updated_at": "2026-11-30T17:06:28.574236+09:00",
       "auto": true
     }
   }
