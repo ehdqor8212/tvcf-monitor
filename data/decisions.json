@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T17:06:28.580266+09:00",
-  "count": 310,
-  "x_count": 1142,
+  "updated_at": "2026-12-01T10:03:17.513741+09:00",
+  "count": 311,
+  "x_count": 1144,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2091,6 +2091,13 @@
       "status": "o",
       "matched_name": "한국가스안전공사",
       "updated_at": "2026-11-30T10:01:54.902082+09:00",
+      "auto": true
+    },
+    "hd현대": {
+      "display_name": "HD현대",
+      "status": "maybe",
+      "matched_name": "(미집행) HD현대",
+      "updated_at": "2026-12-01T10:03:17.502515+09:00",
       "auto": true
     }
   },
@@ -8898,6 +8905,18 @@
       "advertiser": "파리크라상",
       "status": "x",
       "updated_at": "2026-11-30T17:06:28.574236+09:00",
+      "auto": true
+    },
+    "1035526": {
+      "advertiser": "인천광역시",
+      "status": "x",
+      "updated_at": "2026-12-01T10:03:17.505178+09:00",
+      "auto": true
+    },
+    "1035522": {
+      "advertiser": "카카오모빌리티 ",
+      "status": "x",
+      "updated_at": "2026-12-01T10:03:17.507827+09:00",
       "auto": true
     }
   }
