@@ -1,5 +1,332 @@
 [
   {
+    "ad_id": "1035597",
+    "prefix": "bi1973",
+    "url": "https://tvcf.co.kr/play/bi1973-1035597",
+    "card_title": "Stellar Blade × Nintendo Switch 2Take EVE Everywhere",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "Stellar Blade × Nintendo Switch 2",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "Stellar Blade × Nintendo Switch 2",
+    "advertiser_code": "4328427",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-01T17:09:37.114663+09:00"
+  },
+  {
+    "ad_id": "1035595",
+    "prefix": "bi1951",
+    "url": "https://tvcf.co.kr/play/bi1951-1035595",
+    "card_title": "카카오톡 선물하기나에게 주는 선물도 카카오톡 선물하기 [케이크]",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "카카오톡 선물하기",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "카카오",
+    "advertiser_code": "C000012376",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035594",
+        "url": "https://tvcf.co.kr/play/ai1949-1035594",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기나에게 주는 선물도 카카오톡 선물하기 [지갑]"
+      },
+      {
+        "ad_id": "1035593",
+        "url": "https://tvcf.co.kr/play/bi1938-1035593",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기나에게 주는 선물도 카카오톡 선물하기 [딸기]"
+      },
+      {
+        "ad_id": "1035591",
+        "url": "https://tvcf.co.kr/play/bi1916-1035591",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기나에게 주는 선물도 카카오톡 선물하기 [액막이 명태]"
+      },
+      {
+        "ad_id": "1035590",
+        "url": "https://tvcf.co.kr/play/ai2905-1035590",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기나에게 주는 선물도 카카오톡 선물하기 [장갑]"
+      },
+      {
+        "ad_id": "1035589",
+        "url": "https://tvcf.co.kr/play/bi1894-1035589",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기나에게 주는 선물도 카카오톡 선물하기 [핑크 휴지]"
+      },
+      {
+        "ad_id": "1035582",
+        "url": "https://tvcf.co.kr/play/ai1826-1035582",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기내가 아니까 내가 나선다 [15초 B]"
+      },
+      {
+        "ad_id": "1035581",
+        "url": "https://tvcf.co.kr/play/bi1815-1035581",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기내가 아니까 내가 나선다 [15초 A]"
+      },
+      {
+        "ad_id": "1035583",
+        "url": "https://tvcf.co.kr/play/bi1837-1035583",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기내가 아니까 내가 나선다 [30초 C]"
+      },
+      {
+        "ad_id": "1035580",
+        "url": "https://tvcf.co.kr/play/ai2804-1035580",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기내가 아니까 내가 나선다 [30초 B]"
+      },
+      {
+        "ad_id": "1035579",
+        "url": "https://tvcf.co.kr/play/bi1793-1035579",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기내가 아니까 내가 나선다 [30초 A]"
+      },
+      {
+        "ad_id": "1035554",
+        "url": "https://tvcf.co.kr/play/ai1545-1035554",
+        "brand": "카카오톡 선물하기",
+        "campaign": null,
+        "card_title": "카카오톡 선물하기내가 아니까 내가 나선다 (full ver.)"
+      }
+    ],
+    "variant_count": 12,
+    "collected_at": "2026-12-01T17:09:37.114672+09:00"
+  },
+  {
+    "ad_id": "1035578",
+    "prefix": "ai1782",
+    "url": "https://tvcf.co.kr/play/ai1782-1035578",
+    "card_title": "바비톡만난지 얼마나 됐다고.. 벌써 갈아탄다고? [Full ver.]",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "바비톡",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "바비톡",
+    "advertiser_code": "C000142409",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035577",
+        "url": "https://tvcf.co.kr/play/bi1771-1035577",
+        "brand": "바비톡",
+        "campaign": null,
+        "card_title": "바비톡그때 걔랑은? 뭐.. 아직 비교 중 [Full ver.]"
+      },
+      {
+        "ad_id": "1035571",
+        "url": "https://tvcf.co.kr/play/bi1714-1035571",
+        "brand": "바비톡",
+        "campaign": null,
+        "card_title": "바비톡관리는 이기적으로 선택은 바비톡으로 [30초]"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-01T17:09:37.114681+09:00"
+  },
+  {
+    "ad_id": "1035570",
+    "prefix": "ai2703",
+    "url": "https://tvcf.co.kr/play/ai2703-1035570",
+    "card_title": "니코레트 퀵미스트스프레이로 흡연욕구를 빠르게 완화합니다, 니코레트 퀵미스트",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "니코레트 퀵미스트",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털 범퍼",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": "한국존슨앤드존슨",
+    "advertiser_code": "C000001424",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035572",
+        "url": "https://tvcf.co.kr/play/ai1725-1035572",
+        "brand": "니코레트 퀵미스트",
+        "campaign": null,
+        "card_title": "니코레트 퀵미스트볼 안쪽에 직접 분사해 흡연욕구를 빠르게 완화합니다, 니코레트 퀵미스트"
+      },
+      {
+        "ad_id": "1035566",
+        "url": "https://tvcf.co.kr/play/ai1668-1035566",
+        "brand": "니코레트 퀵미스트",
+        "campaign": null,
+        "card_title": "니코레트 퀵미스트새로운 금연솔루션, 니코레트 퀵미스트"
+      },
+      {
+        "ad_id": "1035567",
+        "url": "https://tvcf.co.kr/play/bi1679-1035567",
+        "brand": "니코레트 퀵미스트",
+        "campaign": null,
+        "card_title": "니코레트 퀵미스트대한민국 새로운 금연솔루션을 만나다, 니코레트 퀵미스트"
+      },
+      {
+        "ad_id": "1035569",
+        "url": "https://tvcf.co.kr/play/bi1692-1035569",
+        "brand": "니코레트 퀵미스트",
+        "campaign": null,
+        "card_title": "니코레트 퀵미스트대한민국 새로운 금연솔루션을 만나다, 니코레트 퀵미스트"
+      }
+    ],
+    "variant_count": 5,
+    "collected_at": "2026-12-01T17:09:37.114685+09:00"
+  },
+  {
+    "ad_id": "1035565",
+    "prefix": "bi1657",
+    "url": "https://tvcf.co.kr/play/bi1657-1035565",
+    "card_title": "오딘Q: 발키리스콜공식 티저 트레일러 영상 (Full Ver.)",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "오딘Q: 발키리스콜",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "카카오게임즈",
+    "advertiser_code": "C000017089",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035564",
+        "url": "https://tvcf.co.kr/play/ai1646-1035564",
+        "brand": "오딘Q: 발키리스콜",
+        "campaign": null,
+        "card_title": "오딘Q: 발키리스콜공식 티저 트레일러 영상 (Short Ver.)"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-01T17:09:37.114687+09:00"
+  },
+  {
+    "ad_id": "1035562",
+    "prefix": "ai1624",
+    "url": "https://tvcf.co.kr/play/ai1624-1035562",
+    "card_title": "네이버플러스 스토어TEASER V",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "네이버플러스 스토어",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "네이버",
+    "advertiser_code": "C000012216",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035561",
+        "url": "https://tvcf.co.kr/play/bi1613-1035561",
+        "brand": "네이버플러스 스토어",
+        "campaign": null,
+        "card_title": "네이버플러스 스토어TEASER"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-01T17:09:37.114689+09:00"
+  },
+  {
+    "ad_id": "1035560",
+    "prefix": "ai2602",
+    "url": "https://tvcf.co.kr/play/ai2602-1035560",
+    "card_title": "현대자동차떨어지는 건 별똥별이 아닌 내 눈물 I WISHING STAR : 별똥별의 귀환",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "현대자동차",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "자동차/정유",
+    "sub_categories": [],
+    "advertiser": "현대자동차",
+    "advertiser_code": "C000001480",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035559",
+        "url": "https://tvcf.co.kr/play/bi1591-1035559",
+        "brand": "현대자동차",
+        "campaign": null,
+        "card_title": "현대자동차별똥별, 숨겨왔던 능력 첫 공개 I WISHING STAR : 별똥별의 귀환"
+      },
+      {
+        "ad_id": "1035558",
+        "url": "https://tvcf.co.kr/play/ai1589-1035558",
+        "brand": "현대자동차",
+        "campaign": null,
+        "card_title": "현대자동차별똥별이 지구에서 살아남는 법 I WISHING STAR : 별똥별의 귀환"
+      },
+      {
+        "ad_id": "1035556",
+        "url": "https://tvcf.co.kr/play/ai1567-1035556",
+        "brand": "현대자동차",
+        "campaign": null,
+        "card_title": "현대자동차[현대자동차 x 구교환 x 도경수] WISHING STAR : 별똥별의 귀환 I Main Film"
+      }
+    ],
+    "variant_count": 4,
+    "collected_at": "2026-12-01T17:09:37.114691+09:00"
+  },
+  {
+    "ad_id": "1035547",
+    "prefix": "bi1477",
+    "url": "https://tvcf.co.kr/play/bi1477-1035547",
+    "card_title": "KB차차차이것이 중고차의 새로운 거래 | ALL NEW KB차차차 (15s)",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "KB차차차",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "바이럴",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "KB금융그룹",
+    "advertiser_code": "C000010144",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035545",
+        "url": "https://tvcf.co.kr/play/bi1455-1035545",
+        "brand": "KB차차차",
+        "campaign": null,
+        "card_title": "KB차차차이것이 중고차의 새로운 거래 | ALL NEW KB차차차 (30s)"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-01T17:09:37.114699+09:00"
+  },
+  {
     "ad_id": "1035527",
     "prefix": "bi1275",
     "url": "https://tvcf.co.kr/play/bi1275-1035527",
@@ -17,6 +344,91 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-01T10:03:17.441161+09:00"
+  },
+  {
+    "ad_id": "1035576",
+    "prefix": "ai1769",
+    "url": "https://tvcf.co.kr/play/ai1769-1035576",
+    "card_title": "바비톡조건 좀 볼게, 다 같은 시술은 아니니까 [15초]",
+    "onair": "11.30",
+    "registered_short": "12.01",
+    "brand": "바비톡",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "바비톡",
+    "advertiser_code": "C000142409",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035575",
+        "url": "https://tvcf.co.kr/play/bi1758-1035575",
+        "brand": "바비톡",
+        "campaign": null,
+        "card_title": "바비톡확실히 검증할게, 내 얼굴에 하는 선택이니까 [15초]"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-01T17:09:37.114683+09:00"
+  },
+  {
+    "ad_id": "1035553",
+    "prefix": "bi1534",
+    "url": "https://tvcf.co.kr/play/bi1534-1035553",
+    "card_title": "여기어때올겨울 무료 크루즈 여행어때 (ft. 이순신 장군)",
+    "onair": "11.30",
+    "registered_short": "12.01",
+    "brand": "여기어때",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "디지털(인터넷)",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "여기어때컴퍼니",
+    "advertiser_code": "C000015379",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-01T17:09:37.114693+09:00"
+  },
+  {
+    "ad_id": "1035550",
+    "prefix": "ai2501",
+    "url": "https://tvcf.co.kr/play/ai2501-1035550",
+    "card_title": "롯데마트연말 홈파티 준비는 롯데마트·슈퍼 '12월 통큰데이' (1203~1206)",
+    "onair": "11.30",
+    "registered_short": "12.01",
+    "brand": "롯데마트",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "공중파",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "롯데마트",
+    "advertiser_code": "C000007425",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-01T17:09:37.114697+09:00"
+  },
+  {
+    "ad_id": "1035544",
+    "prefix": "ai1444",
+    "url": "https://tvcf.co.kr/play/ai1444-1035544",
+    "card_title": "투썸플레이스스초생과 함께, 홀리데이를 홀리데이답게",
+    "onair": "11.30",
+    "registered_short": "12.01",
+    "brand": "투썸플레이스",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "공중파",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "투썸플레이스",
+    "advertiser_code": "C000112588",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-01T17:09:37.114695+09:00"
   },
   {
     "ad_id": "1035526",
@@ -184,6 +596,34 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-30T10:01:54.838736+09:00"
+  },
+  {
+    "ad_id": "1035598",
+    "prefix": "ai1984",
+    "url": "https://tvcf.co.kr/play/ai1984-1035598",
+    "card_title": "CJ 올리브영[올영세일] 12월 올영세일, 혜택이 켜진다!",
+    "onair": "11.27",
+    "registered_short": "12.01",
+    "brand": "CJ 올리브영",
+    "campaign": null,
+    "registered_date": "2026-11-27",
+    "media_type": "디지털(인터넷)",
+    "main_category": "화장품",
+    "sub_categories": [],
+    "advertiser": "CJ올리브영",
+    "advertiser_code": "C000012459",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035585",
+        "url": "https://tvcf.co.kr/play/bi1859-1035585",
+        "brand": "CJ 올리브영",
+        "campaign": null,
+        "card_title": "CJ 올리브영[올영세일] 12월 올영세일, 혜택이 켜진다!"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-01T17:09:37.114678+09:00"
   },
   {
     "ad_id": "1035494",
@@ -2466,6 +2906,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-11-18T17:03:57.074003+09:00"
+  },
+  {
+    "ad_id": "1035600",
+    "prefix": "ai306",
+    "url": "https://tvcf.co.kr/play/ai306-1035600",
+    "card_title": "국가보훈부독립유공자 바로 봄 캠페인 [우리 동네 영웅에게 연결 중]",
+    "onair": "11.17",
+    "registered_short": "12.01",
+    "brand": "국가보훈부",
+    "campaign": null,
+    "registered_date": "2026-11-17",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "국가보훈부",
+    "advertiser_code": "C000166894",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-01T17:09:37.114675+09:00"
   },
   {
     "ad_id": "1034417",

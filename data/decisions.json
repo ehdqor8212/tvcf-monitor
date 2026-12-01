@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T10:03:17.513741+09:00",
+  "updated_at": "2026-12-01T17:09:37.191009+09:00",
   "count": 311,
-  "x_count": 1144,
+  "x_count": 1148,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -8917,6 +8917,30 @@
       "advertiser": "카카오모빌리티 ",
       "status": "x",
       "updated_at": "2026-12-01T10:03:17.507827+09:00",
+      "auto": true
+    },
+    "1035597": {
+      "advertiser": "Stellar Blade × Nintendo Switch 2",
+      "status": "x",
+      "updated_at": "2026-12-01T17:09:37.177315+09:00",
+      "auto": true
+    },
+    "1035600": {
+      "advertiser": "국가보훈부",
+      "status": "x",
+      "updated_at": "2026-12-01T17:09:37.180005+09:00",
+      "auto": true
+    },
+    "1035544": {
+      "advertiser": "투썸플레이스",
+      "status": "x",
+      "updated_at": "2026-12-01T17:09:37.182697+09:00",
+      "auto": true
+    },
+    "1035547": {
+      "advertiser": "KB금융그룹",
+      "status": "x",
+      "updated_at": "2026-12-01T17:09:37.185369+09:00",
       "auto": true
     }
   }
