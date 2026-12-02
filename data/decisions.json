@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T10:07:24.294161+09:00",
-  "count": 313,
-  "x_count": 1152,
+  "updated_at": "2026-12-02T17:07:10.677990+09:00",
+  "count": 315,
+  "x_count": 1160,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2112,6 +2112,20 @@
       "status": "o",
       "matched_name": "디지털대성",
       "updated_at": "2026-12-02T10:07:24.289748+09:00",
+      "auto": true
+    },
+    "업비트": {
+      "display_name": "업비트",
+      "status": "maybe",
+      "matched_name": "(미집행) 업비트",
+      "updated_at": "2026-12-02T17:07:10.655920+09:00",
+      "auto": true
+    },
+    "국민체육진흥공단": {
+      "display_name": "국민체육진흥공단",
+      "status": "o",
+      "matched_name": "국민체육진흥공단",
+      "updated_at": "2026-12-02T17:07:10.672684+09:00",
       "auto": true
     }
   },
@@ -8979,6 +8993,54 @@
       "advertiser": "면사랑 ",
       "status": "x",
       "updated_at": "2026-12-02T10:07:24.289539+09:00",
+      "auto": true
+    },
+    "1035692": {
+      "advertiser": "교황청 2027서울세계청년대회조직위원회",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.654134+09:00",
+      "auto": true
+    },
+    "1035673": {
+      "advertiser": "하나은행",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.658316+09:00",
+      "auto": true
+    },
+    "1035651": {
+      "advertiser": "카카오모빌리티 ",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.660695+09:00",
+      "auto": true
+    },
+    "1035671": {
+      "advertiser": "카카오모빌리티 ",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.663072+09:00",
+      "auto": true
+    },
+    "1035663": {
+      "advertiser": "카카오모빌리티 ",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.665454+09:00",
+      "auto": true
+    },
+    "1035638": {
+      "advertiser": "우주텍",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.667826+09:00",
+      "auto": true
+    },
+    "1035662": {
+      "advertiser": "당진해나루쌀조합공동사업법인",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.670192+09:00",
+      "auto": true
+    },
+    "1035649": {
+      "advertiser": "넷플릭스서비시스코리아",
+      "status": "x",
+      "updated_at": "2026-12-02T17:07:10.672551+09:00",
       "auto": true
     }
   }

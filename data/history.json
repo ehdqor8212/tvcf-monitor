@@ -1,5 +1,59 @@
 [
   {
+    "ad_id": "1035687",
+    "prefix": "bi1873",
+    "url": "https://tvcf.co.kr/play/bi1873-1035687",
+    "card_title": "SK텔레콤“네 눈에는 저게 안 보이니??” 시력 2.0 그녀의 정체는?",
+    "onair": "12.02",
+    "registered_short": "12.02",
+    "brand": "SK텔레콤",
+    "campaign": null,
+    "registered_date": "2026-12-02",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "sk텔레콤",
+    "advertiser_code": "C000003568",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035691",
+        "url": "https://tvcf.co.kr/play/bi1917-1035691",
+        "brand": "SK텔레콤",
+        "campaign": null,
+        "card_title": "SK텔레콤혼자만 VIP석에 앉아 콘서트 보는 그녀👀"
+      },
+      {
+        "ad_id": "1035690",
+        "url": "https://tvcf.co.kr/play/ai2906-1035690",
+        "brand": "SK텔레콤",
+        "campaign": null,
+        "card_title": "SK텔레콤유난히 사람 많은 곳을 좋아하는 얼짱 각도😎 그녀"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-02T17:07:10.574810+09:00"
+  },
+  {
+    "ad_id": "1035672",
+    "prefix": "ai1726",
+    "url": "https://tvcf.co.kr/play/ai1726-1035672",
+    "card_title": "써브웨이모든 것은 “두 번 굽기”에서 시작되었다",
+    "onair": "12.02",
+    "registered_short": "12.02",
+    "brand": "써브웨이",
+    "campaign": null,
+    "registered_date": "2026-12-02",
+    "media_type": "디지털(인터넷)",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "써브웨이코리아",
+    "advertiser_code": "C000012475",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574836+09:00"
+  },
+  {
     "ad_id": "1035618",
     "prefix": "ai1186",
     "url": "https://tvcf.co.kr/play/ai1186-1035618",
@@ -28,6 +82,129 @@
     "collected_at": "2026-12-02T10:07:24.235081+09:00"
   },
   {
+    "ad_id": "1035673",
+    "prefix": "bi1737",
+    "url": "https://tvcf.co.kr/play/bi1737-1035673",
+    "card_title": "하나은행하나 나라사랑카드, G-DRAGON을 만나다",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "하나은행",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "하나은행",
+    "advertiser_code": "C000001399",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574832+09:00"
+  },
+  {
+    "ad_id": "1035666",
+    "prefix": "ai1669",
+    "url": "https://tvcf.co.kr/play/ai1669-1035666",
+    "card_title": "업비트슈카 × 박정호 × 니니, 이 조합은 박수각 | 박슈랩업 티저",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "업비트",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "업비트",
+    "advertiser_code": "4329821",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035614",
+        "url": "https://tvcf.co.kr/play/ai1142-1035614",
+        "brand": "업비트",
+        "campaign": null,
+        "card_title": "업비트슈카 × 박정호 × 니니, 이 조합은 박수각 | 박슈랩업 티저"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-02T17:07:10.574829+09:00"
+  },
+  {
+    "ad_id": "1035662",
+    "prefix": "ai1625",
+    "url": "https://tvcf.co.kr/play/ai1625-1035662",
+    "card_title": "당진 해나루 쌀맛있는 밥이 생각날 땐? 해나루 쌀!",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "당진 해나루 쌀",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "당진해나루쌀조합공동사업법인",
+    "advertiser_code": "C000169957",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574855+09:00"
+  },
+  {
+    "ad_id": "1035649",
+    "prefix": "bi1491",
+    "url": "https://tvcf.co.kr/play/bi1491-1035649",
+    "card_title": "넷플릭스천천히 강렬하게",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "넷플릭스",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "시보광고",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "넷플릭스서비시스코리아",
+    "advertiser_code": "C000162453",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574858+09:00"
+  },
+  {
+    "ad_id": "1035647",
+    "prefix": "bi1478",
+    "url": "https://tvcf.co.kr/play/bi1478-1035647",
+    "card_title": "테라플루따뜻한 한 잔의 빠른 효과, 테라플루 (Teddy Bear, 15\")",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "테라플루",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": "헤일리온",
+    "advertiser_code": "C000169139",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574868+09:00"
+  },
+  {
+    "ad_id": "1035646",
+    "prefix": "ai1467",
+    "url": "https://tvcf.co.kr/play/ai1467-1035646",
+    "card_title": "메르세데스 밴츠CLASS OF DRIVING",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "메르세데스 밴츠",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "자동차/정유",
+    "sub_categories": [],
+    "advertiser": "메르세데스 벤츠코리아",
+    "advertiser_code": "C000011426",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574865+09:00"
+  },
+  {
     "ad_id": "1035642",
     "prefix": "ai1423",
     "url": "https://tvcf.co.kr/play/ai1423-1035642",
@@ -45,6 +222,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-02T10:07:24.235080+09:00"
+  },
+  {
+    "ad_id": "1035641",
+    "prefix": "bi1412",
+    "url": "https://tvcf.co.kr/play/bi1412-1035641",
+    "card_title": "국민체육진흥공단대한민국 스포츠생활권, KSPO가 넓혀갑니다 | with 한선화",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "국민체육진흥공단",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "국민체육진흥공단",
+    "advertiser_code": "C000005674",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574861+09:00"
   },
   {
     "ad_id": "1035640",
@@ -73,6 +269,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-02T10:07:24.235078+09:00"
+  },
+  {
+    "ad_id": "1035638",
+    "prefix": "ai1388",
+    "url": "https://tvcf.co.kr/play/ai1388-1035638",
+    "card_title": "르무통따뜻하고 편안한 울패딩 신발 코지3 박정민",
+    "onair": "12.01",
+    "registered_short": "12.02",
+    "brand": "르무통",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "패션/스포츠",
+    "sub_categories": [],
+    "advertiser": "우주텍",
+    "advertiser_code": "C000161975",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574852+09:00"
   },
   {
     "ad_id": "1035637",
@@ -214,6 +429,25 @@
     ],
     "variant_count": 6,
     "collected_at": "2026-12-02T10:07:24.235083+09:00"
+  },
+  {
+    "ad_id": "1035625",
+    "prefix": "bi1254",
+    "url": "https://tvcf.co.kr/play/bi1254-1035625",
+    "card_title": "보건복지부 금연캠페인[금연구독 PLUS] 나에게 딱 맞는 금연플랜, 금연구독 PLUS(30s)",
+    "onair": "12.01",
+    "registered_short": "12.01",
+    "brand": "보건복지부 금연캠페인",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "보건복지부",
+    "advertiser_code": "C000005772",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574870+09:00"
   },
   {
     "ad_id": "1035621",
@@ -749,6 +983,41 @@
     "collected_at": "2026-12-01T10:03:17.441161+09:00"
   },
   {
+    "ad_id": "1035651",
+    "prefix": "bi1513",
+    "url": "https://tvcf.co.kr/play/bi1513-1035651",
+    "card_title": "카카오T 퀵카퀵 불러. 중고 거래 | 세로형",
+    "onair": "11.30",
+    "registered_short": "12.02",
+    "brand": "카카오T 퀵",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "디지털(인터넷)",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "카카오모빌리티 ",
+    "advertiser_code": "C000028370",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035652",
+        "url": "https://tvcf.co.kr/play/ai1524-1035652",
+        "brand": "카카오T 퀵",
+        "campaign": null,
+        "card_title": "카카오T 퀵카퀵 불러. 애착 인형"
+      },
+      {
+        "ad_id": "1035653",
+        "url": "https://tvcf.co.kr/play/bi1535-1035653",
+        "brand": "카카오T 퀵",
+        "campaign": null,
+        "card_title": "카카오T 퀵카퀵 불러. 재회"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-02T17:07:10.574839+09:00"
+  },
+  {
     "ad_id": "1035623",
     "prefix": "bi1232",
     "url": "https://tvcf.co.kr/play/bi1232-1035623",
@@ -1263,6 +1532,34 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-11-27T17:04:21.886249+09:00"
+  },
+  {
+    "ad_id": "1035663",
+    "prefix": "bi1636",
+    "url": "https://tvcf.co.kr/play/bi1636-1035663",
+    "card_title": "카카오T 퀵잘 나가는 직장인의 치트퀵. 스타트업",
+    "onair": "11.26",
+    "registered_short": "12.02",
+    "brand": "카카오T 퀵",
+    "campaign": null,
+    "registered_date": "2026-11-26",
+    "media_type": "디지털(인터넷)",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "카카오모빌리티 ",
+    "advertiser_code": "C000028370",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035660",
+        "url": "https://tvcf.co.kr/play/ai2603-1035660",
+        "brand": "카카오T 퀵",
+        "campaign": null,
+        "card_title": "카카오T 퀵잘 나가는 가게의 치트퀵. 편집샵"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-02T17:07:10.574849+09:00"
   },
   {
     "ad_id": "1035429",
@@ -2086,6 +2383,41 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-24T17:02:39.378922+09:00"
+  },
+  {
+    "ad_id": "1035671",
+    "prefix": "bi1715",
+    "url": "https://tvcf.co.kr/play/bi1715-1035671",
+    "card_title": "카카오T 퀵잘 나가는 가게의 치트퀵. 꽃집",
+    "onair": "11.23",
+    "registered_short": "12.02",
+    "brand": "카카오T 퀵",
+    "campaign": null,
+    "registered_date": "2026-11-23",
+    "media_type": "디지털(인터넷)",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "카카오모빌리티 ",
+    "advertiser_code": "C000028370",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035670",
+        "url": "https://tvcf.co.kr/play/ai2704-1035670",
+        "brand": "카카오T 퀵",
+        "campaign": null,
+        "card_title": "카카오T 퀵잘 나가는 가게의 치트퀵. 케이크집"
+      },
+      {
+        "ad_id": "1035669",
+        "url": "https://tvcf.co.kr/play/bi1693-1035669",
+        "brand": "카카오T 퀵",
+        "campaign": null,
+        "card_title": "카카오T 퀵잘 나가는 가게의 치트퀵. 원단집"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-02T17:07:10.574844+09:00"
   },
   {
     "ad_id": "1034886",
@@ -6751,6 +7083,25 @@
     "collected_at": "2026-11-06T17:05:39.043246+09:00"
   },
   {
+    "ad_id": "1035692",
+    "prefix": "ai1928",
+    "url": "https://tvcf.co.kr/play/ai1928-1035692",
+    "card_title": "2027 서울 세계청년대회그런 대회 아닙니다",
+    "onair": "11.05",
+    "registered_short": "12.02",
+    "brand": "2027 서울 세계청년대회",
+    "campaign": null,
+    "registered_date": "2026-11-05",
+    "media_type": "디지털(인터넷)",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": "교황청 2027서울세계청년대회조직위원회",
+    "advertiser_code": "4330350",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574793+09:00"
+  },
+  {
     "ad_id": "1034958",
     "prefix": "ai1584",
     "url": "https://tvcf.co.kr/play/ai1584-1034958",
@@ -8501,6 +8852,25 @@
     "collected_at": "2026-11-16T10:03:34.239209+09:00"
   },
   {
+    "ad_id": "1035686",
+    "prefix": "ai1862",
+    "url": "https://tvcf.co.kr/play/ai1862-1035686",
+    "card_title": "롯데마트갱꾸닭",
+    "onair": "10.01",
+    "registered_short": "12.02",
+    "brand": "롯데마트",
+    "campaign": null,
+    "registered_date": "2026-10-01",
+    "media_type": "디지털 범퍼",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574814+09:00"
+  },
+  {
     "ad_id": "1035426",
     "prefix": "ai1263",
     "url": "https://tvcf.co.kr/play/ai1263-1035426",
@@ -8546,6 +8916,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-24T10:03:41.525444+09:00"
+  },
+  {
+    "ad_id": "1035682",
+    "prefix": "ai1827",
+    "url": "https://tvcf.co.kr/play/ai1827-1035682",
+    "card_title": "삼성 갤럭시 탭 S12 울트라Galaxy Tab S12 Ultra Intro Film",
+    "onair": "09.30",
+    "registered_short": "12.02",
+    "brand": "삼성 갤럭시 탭 S12 울트라",
+    "campaign": null,
+    "registered_date": "2026-09-30",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "삼성전자",
+    "advertiser_code": "C000001257",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574822+09:00"
   },
   {
     "ad_id": "1032856",
@@ -12777,6 +13166,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-09-02T10:06:21.067583+09:00"
+  },
+  {
+    "ad_id": "1035685",
+    "prefix": "bi1851",
+    "url": "https://tvcf.co.kr/play/bi1851-1035685",
+    "card_title": "롯데마트꿀잠꽃게",
+    "onair": "09.01",
+    "registered_short": "12.02",
+    "brand": "롯데마트",
+    "campaign": null,
+    "registered_date": "2026-09-01",
+    "media_type": "디지털 범퍼",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574818+09:00"
   },
   {
     "ad_id": "1028455",
@@ -42558,6 +42966,25 @@
     ],
     "variant_count": 3,
     "collected_at": "2026-06-02T17:02:32.819229+09:00"
+  },
+  {
+    "ad_id": "1035468",
+    "prefix": "ai1689",
+    "url": "https://tvcf.co.kr/play/ai1689-1035468",
+    "card_title": "삼성 갤럭시 S26 울트라Quick Share – Dog (Global)",
+    "onair": "06.01",
+    "registered_short": "12.02",
+    "brand": "삼성 갤럭시 S26 울트라",
+    "campaign": null,
+    "registered_date": "2026-06-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "삼성전자",
+    "advertiser_code": "C000001257",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-02T17:07:10.574825+09:00"
   },
   {
     "ad_id": "1024671",
