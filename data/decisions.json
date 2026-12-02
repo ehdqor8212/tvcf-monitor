@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T17:09:37.191009+09:00",
-  "count": 311,
-  "x_count": 1148,
+  "updated_at": "2026-12-02T10:07:24.294161+09:00",
+  "count": 313,
+  "x_count": 1152,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2098,6 +2098,20 @@
       "status": "maybe",
       "matched_name": "(미집행) HD현대",
       "updated_at": "2026-12-01T10:03:17.502515+09:00",
+      "auto": true
+    },
+    "헤일리온": {
+      "display_name": "헤일리온",
+      "status": "maybe",
+      "matched_name": "헤일리온코리아",
+      "updated_at": "2026-12-02T10:07:24.287625+09:00",
+      "auto": true
+    },
+    "디지털대성": {
+      "display_name": "디지털대성",
+      "status": "o",
+      "matched_name": "디지털대성",
+      "updated_at": "2026-12-02T10:07:24.289748+09:00",
       "auto": true
     }
   },
@@ -8941,6 +8955,30 @@
       "advertiser": "KB금융그룹",
       "status": "x",
       "updated_at": "2026-12-01T17:09:37.185369+09:00",
+      "auto": true
+    },
+    "1035563": {
+      "advertiser": "신용회복위원회",
+      "status": "x",
+      "updated_at": "2026-12-02T10:07:24.281825+09:00",
+      "auto": true
+    },
+    "1035601": {
+      "advertiser": "우주텍",
+      "status": "x",
+      "updated_at": "2026-12-02T10:07:24.283782+09:00",
+      "auto": true
+    },
+    "1035636": {
+      "advertiser": "구몬학습",
+      "status": "x",
+      "updated_at": "2026-12-02T10:07:24.285729+09:00",
+      "auto": true
+    },
+    "1035642": {
+      "advertiser": "면사랑 ",
+      "status": "x",
+      "updated_at": "2026-12-02T10:07:24.289539+09:00",
       "auto": true
     }
   }
