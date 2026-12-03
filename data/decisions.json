@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T17:07:10.677990+09:00",
+  "updated_at": "2026-12-03T10:03:48.370485+09:00",
   "count": 315,
-  "x_count": 1160,
+  "x_count": 1164,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9041,6 +9041,30 @@
       "advertiser": "넷플릭스서비시스코리아",
       "status": "x",
       "updated_at": "2026-12-02T17:07:10.672551+09:00",
+      "auto": true
+    },
+    "1035728": {
+      "advertiser": "배달의민족",
+      "status": "x",
+      "updated_at": "2026-12-03T10:03:48.356209+09:00",
+      "auto": true
+    },
+    "1035726": {
+      "advertiser": "한화손보",
+      "status": "x",
+      "updated_at": "2026-12-03T10:03:48.359016+09:00",
+      "auto": true
+    },
+    "1035689": {
+      "advertiser": "KB금융그룹",
+      "status": "x",
+      "updated_at": "2026-12-03T10:03:48.361785+09:00",
+      "auto": true
+    },
+    "1035653": {
+      "advertiser": "카카오모빌리티 ",
+      "status": "x",
+      "updated_at": "2026-12-03T10:03:48.364539+09:00",
       "auto": true
     }
   }
