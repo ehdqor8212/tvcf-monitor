@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T10:03:48.370485+09:00",
-  "count": 315,
-  "x_count": 1164,
+  "updated_at": "2026-12-03T17:03:19.866485+09:00",
+  "count": 318,
+  "x_count": 1166,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2126,6 +2126,27 @@
       "status": "o",
       "matched_name": "국민체육진흥공단",
       "updated_at": "2026-12-02T17:07:10.672684+09:00",
+      "auto": true
+    },
+    "삼성증권": {
+      "display_name": "삼성증권",
+      "status": "o",
+      "matched_name": "삼성증권",
+      "updated_at": "2026-12-03T17:03:19.856501+09:00",
+      "auto": true
+    },
+    "대한항공": {
+      "display_name": "대한항공",
+      "status": "o",
+      "matched_name": "대한항공",
+      "updated_at": "2026-12-03T17:03:19.856734+09:00",
+      "auto": true
+    },
+    "메가스터디교육": {
+      "display_name": "메가스터디교육",
+      "status": "maybe",
+      "matched_name": "메가스터디",
+      "updated_at": "2026-12-03T17:03:19.860945+09:00",
       "auto": true
     }
   },
@@ -9065,6 +9086,18 @@
       "advertiser": "카카오모빌리티 ",
       "status": "x",
       "updated_at": "2026-12-03T10:03:48.364539+09:00",
+      "auto": true
+    },
+    "1035784": {
+      "advertiser": "MIND BRIDGE",
+      "status": "x",
+      "updated_at": "2026-12-03T17:03:19.856012+09:00",
+      "auto": true
+    },
+    "1035737": {
+      "advertiser": "한국건강증진개발원",
+      "status": "x",
+      "updated_at": "2026-12-03T17:03:19.859322+09:00",
       "auto": true
     }
   }
