@@ -1,5 +1,85 @@
 [
   {
+    "ad_id": "1035917",
+    "prefix": "bi1178",
+    "url": "https://tvcf.co.kr/play/bi1178-1035917",
+    "card_title": "넥슨세상에서 가장 귀한 못난이 메달, 손자국메달 캠페인",
+    "onair": "12.04",
+    "registered_short": "12.04",
+    "brand": "넥슨",
+    "campaign": null,
+    "registered_date": "2026-12-04",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "넥슨",
+    "advertiser_code": "C000010247",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T17:04:32.264324+09:00"
+  },
+  {
+    "ad_id": "1035910",
+    "prefix": "ai2101",
+    "url": "https://tvcf.co.kr/play/ai2101-1035910",
+    "card_title": "정관장정관장 정축제",
+    "onair": "12.04",
+    "registered_short": "12.04",
+    "brand": "정관장",
+    "campaign": null,
+    "registered_date": "2026-12-04",
+    "media_type": "공중파",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "한국인삼공사",
+    "advertiser_code": "C000007458",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T17:04:32.264335+09:00"
+  },
+  {
+    "ad_id": "1035928",
+    "prefix": "ai1281",
+    "url": "https://tvcf.co.kr/play/ai1281-1035928",
+    "card_title": "nap nap (냅냅)신경 끌 자유, nap nap | QR 포스터편 | 15s",
+    "onair": "12.03",
+    "registered_short": "12.04",
+    "brand": "nap nap (냅냅)",
+    "campaign": null,
+    "registered_date": "2026-12-03",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "nap nap (냅냅)",
+    "advertiser_code": "4332796",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035927",
+        "url": "https://tvcf.co.kr/play/bi1279-1035927",
+        "brand": "nap nap (냅냅)",
+        "campaign": null,
+        "card_title": "nap nap (냅냅)신경 끌 자유, nap nap | QR 큐브편 | 15s"
+      },
+      {
+        "ad_id": "1035926",
+        "url": "https://tvcf.co.kr/play/ai1268-1035926",
+        "brand": "nap nap (냅냅)",
+        "campaign": null,
+        "card_title": "nap nap (냅냅)신경 끌 자유, nap nap | QR 복권편 | 15s"
+      },
+      {
+        "ad_id": "1035925",
+        "url": "https://tvcf.co.kr/play/bi1257-1035925",
+        "brand": "nap nap (냅냅)",
+        "campaign": null,
+        "card_title": "nap nap (냅냅)신경 끌 자유, nap nap | 브랜드 실체편 | 30s"
+      }
+    ],
+    "variant_count": 4,
+    "collected_at": "2026-12-04T17:04:32.264311+09:00"
+  },
+  {
     "ad_id": "1035801",
     "prefix": "bi219",
     "url": "https://tvcf.co.kr/play/bi219-1035801",
@@ -99,6 +179,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-03T17:03:19.797349+09:00"
+  },
+  {
+    "ad_id": "1035912",
+    "prefix": "ai1123",
+    "url": "https://tvcf.co.kr/play/ai1123-1035912",
+    "card_title": "코웨이 테라솔 U[Coway Therasol U] 앉아봐요 편",
+    "onair": "12.02",
+    "registered_short": "12.04",
+    "brand": "코웨이 테라솔 U",
+    "campaign": null,
+    "registered_date": "2026-12-02",
+    "media_type": "공중파",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": "코웨이",
+    "advertiser_code": "C000004037",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T17:04:32.264331+09:00"
   },
   {
     "ad_id": "1035831",
@@ -407,6 +506,25 @@
     "collected_at": "2026-12-02T10:07:24.235081+09:00"
   },
   {
+    "ad_id": "1035911",
+    "prefix": "bi1112",
+    "url": "https://tvcf.co.kr/play/bi1112-1035911",
+    "card_title": "매쿰7매쿰7, 깊은 진피층부터 채우다",
+    "onair": "12.01",
+    "registered_short": "12.04",
+    "brand": "매쿰7",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "사치바이오",
+    "advertiser_code": "4332545",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T17:04:32.264333+09:00"
+  },
+  {
     "ad_id": "1035807",
     "prefix": "bi276",
     "url": "https://tvcf.co.kr/play/bi276-1035807",
@@ -443,6 +561,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-02T17:07:10.574832+09:00"
+  },
+  {
+    "ad_id": "1035668",
+    "prefix": "ai1682",
+    "url": "https://tvcf.co.kr/play/ai1682-1035668",
+    "card_title": "쿡셀요리의 좋은 면을 만듭니다",
+    "onair": "12.01",
+    "registered_short": "12.04",
+    "brand": "쿡셀",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "생활/가정용품",
+    "sub_categories": [],
+    "advertiser": "블랙큐브",
+    "advertiser_code": "C000162417",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T17:04:32.264329+09:00"
   },
   {
     "ad_id": "1035666",
@@ -1353,6 +1490,41 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-01T10:03:17.441161+09:00"
+  },
+  {
+    "ad_id": "1035909",
+    "prefix": "bi299",
+    "url": "https://tvcf.co.kr/play/bi299-1035909",
+    "card_title": "본죽동지데이(30\")",
+    "onair": "11.30",
+    "registered_short": "12.04",
+    "brand": "본죽",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "본아이에프",
+    "advertiser_code": "C000010469",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035907",
+        "url": "https://tvcf.co.kr/play/bi277-1035907",
+        "brand": "본죽",
+        "campaign": null,
+        "card_title": "본죽동지데이"
+      },
+      {
+        "ad_id": "1035908",
+        "url": "https://tvcf.co.kr/play/ai288-1035908",
+        "brand": "본죽",
+        "campaign": null,
+        "card_title": "본죽동지데이"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-04T17:04:32.264336+09:00"
   },
   {
     "ad_id": "1035653",
@@ -2366,6 +2538,34 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-11-26T17:03:17.073159+09:00"
+  },
+  {
+    "ad_id": "1035915",
+    "prefix": "bi1156",
+    "url": "https://tvcf.co.kr/play/bi1156-1035915",
+    "card_title": "메이플스토리 M신규 캐릭터 「노아 블레이드(Noa Blade)」 I 잃어버린 빛의 추적자",
+    "onair": "11.25",
+    "registered_short": "12.04",
+    "brand": "메이플스토리 M",
+    "campaign": null,
+    "registered_date": "2026-11-25",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "넥슨",
+    "advertiser_code": "C000010247",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035914",
+        "url": "https://tvcf.co.kr/play/ai1145-1035914",
+        "brand": "메이플스토리 M",
+        "campaign": null,
+        "card_title": "메이플스토리 M신규 캐릭터 「노아 블레이드(Noa Blade)」 I 잃어버린 빛의 추적자"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-04T17:04:32.264327+09:00"
   },
   {
     "ad_id": "1035487",

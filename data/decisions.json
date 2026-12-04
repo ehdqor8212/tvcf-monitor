@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T10:04:10.021472+09:00",
-  "count": 318,
-  "x_count": 1171,
+  "updated_at": "2026-12-04T17:04:32.318666+09:00",
+  "count": 319,
+  "x_count": 1174,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2147,6 +2147,13 @@
       "status": "maybe",
       "matched_name": "메가스터디",
       "updated_at": "2026-12-03T17:03:19.860945+09:00",
+      "auto": true
+    },
+    "본아이에프": {
+      "display_name": "본아이에프",
+      "status": "o",
+      "matched_name": "본아이에프",
+      "updated_at": "2026-12-04T17:04:32.315242+09:00",
       "auto": true
     }
   },
@@ -9128,6 +9135,24 @@
       "advertiser": "알바천국",
       "status": "x",
       "updated_at": "2026-12-04T10:04:10.015809+09:00",
+      "auto": true
+    },
+    "1035928": {
+      "advertiser": "nap nap (냅냅)",
+      "status": "x",
+      "updated_at": "2026-12-04T17:04:32.311613+09:00",
+      "auto": true
+    },
+    "1035668": {
+      "advertiser": "블랙큐브",
+      "status": "x",
+      "updated_at": "2026-12-04T17:04:32.313325+09:00",
+      "auto": true
+    },
+    "1035911": {
+      "advertiser": "사치바이오",
+      "status": "x",
+      "updated_at": "2026-12-04T17:04:32.314961+09:00",
       "auto": true
     }
   }
