@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T17:03:19.866485+09:00",
+  "updated_at": "2026-12-04T10:04:10.021472+09:00",
   "count": 318,
-  "x_count": 1166,
+  "x_count": 1171,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9098,6 +9098,36 @@
       "advertiser": "한국건강증진개발원",
       "status": "x",
       "updated_at": "2026-12-03T17:03:19.859322+09:00",
+      "auto": true
+    },
+    "1035632": {
+      "advertiser": "구몬학습",
+      "status": "x",
+      "updated_at": "2026-12-04T10:04:10.005418+09:00",
+      "auto": true
+    },
+    "1035831": {
+      "advertiser": "NC소프트",
+      "status": "x",
+      "updated_at": "2026-12-04T10:04:10.007997+09:00",
+      "auto": true
+    },
+    "1035807": {
+      "advertiser": "삼립호빵",
+      "status": "x",
+      "updated_at": "2026-12-04T10:04:10.010595+09:00",
+      "auto": true
+    },
+    "1035805": {
+      "advertiser": "자유고등학교",
+      "status": "x",
+      "updated_at": "2026-12-04T10:04:10.013162+09:00",
+      "auto": true
+    },
+    "1035804": {
+      "advertiser": "알바천국",
+      "status": "x",
+      "updated_at": "2026-12-04T10:04:10.015809+09:00",
       "auto": true
     }
   }

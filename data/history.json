@@ -1,5 +1,24 @@
 [
   {
+    "ad_id": "1035801",
+    "prefix": "bi219",
+    "url": "https://tvcf.co.kr/play/bi219-1035801",
+    "card_title": "관절엔 아나파랙틴지속가능한 관절, 관절엔 아나파랙틴",
+    "onair": "12.03",
+    "registered_short": "12.03",
+    "brand": "관절엔 아나파랙틴",
+    "campaign": null,
+    "registered_date": "2026-12-03",
+    "media_type": "디지털(인터넷)",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": "에이스바이옴",
+    "advertiser_code": "C000168683",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T10:04:09.945641+09:00"
+  },
+  {
     "ad_id": "1035783",
     "prefix": "bi1839",
     "url": "https://tvcf.co.kr/play/bi1839-1035783",
@@ -80,6 +99,79 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-03T17:03:19.797349+09:00"
+  },
+  {
+    "ad_id": "1035831",
+    "prefix": "bi1313",
+    "url": "https://tvcf.co.kr/play/bi1313-1035831",
+    "card_title": "리니지 M기사&마법사 리부트 UNBREAKABLE (Full ver.)",
+    "onair": "12.02",
+    "registered_short": "12.03",
+    "brand": "리니지 M",
+    "campaign": null,
+    "registered_date": "2026-12-02",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "NC소프트",
+    "advertiser_code": "C000006034",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T10:04:09.945628+09:00"
+  },
+  {
+    "ad_id": "1035808",
+    "prefix": "ai287",
+    "url": "https://tvcf.co.kr/play/ai287-1035808",
+    "card_title": "캐논 복합기무브투이미지포스 경제",
+    "onair": "12.02",
+    "registered_short": "12.03",
+    "brand": "캐논 복합기",
+    "campaign": null,
+    "registered_date": "2026-12-02",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "캐논코리아 컨슈머이미징",
+    "advertiser_code": "C000010043",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035806",
+        "url": "https://tvcf.co.kr/play/ai265-1035806",
+        "brand": "캐논 복합기",
+        "campaign": null,
+        "card_title": "캐논 복합기무브투이미지포스 보안"
+      },
+      {
+        "ad_id": "1035809",
+        "url": "https://tvcf.co.kr/play/bi298-1035809",
+        "brand": "캐논 복합기",
+        "campaign": null,
+        "card_title": "캐논 복합기무브투이미지포스 퀄리티"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-04T10:04:09.945631+09:00"
+  },
+  {
+    "ad_id": "1035805",
+    "prefix": "bi254",
+    "url": "https://tvcf.co.kr/play/bi254-1035805",
+    "card_title": "자유고등학교자유고등학교 홍보영상",
+    "onair": "12.02",
+    "registered_short": "12.03",
+    "brand": "자유고등학교",
+    "campaign": null,
+    "registered_date": "2026-12-02",
+    "media_type": "디지털(인터넷)",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": "자유고등학교",
+    "advertiser_code": "4331995",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T10:04:09.945636+09:00"
   },
   {
     "ad_id": "1035784",
@@ -313,6 +405,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-02T10:07:24.235081+09:00"
+  },
+  {
+    "ad_id": "1035807",
+    "prefix": "bi276",
+    "url": "https://tvcf.co.kr/play/bi276-1035807",
+    "card_title": "삼립호빵겨울아 가지마, 올겨울 호빵 몇개?",
+    "onair": "12.01",
+    "registered_short": "12.03",
+    "brand": "삼립호빵",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "케이블",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variant_count": 1,
+    "collected_at": "2026-12-04T10:04:09.945634+09:00"
   },
   {
     "ad_id": "1035673",
@@ -559,6 +670,34 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-02T10:07:24.235073+09:00"
+  },
+  {
+    "ad_id": "1035632",
+    "prefix": "ai1322",
+    "url": "https://tvcf.co.kr/play/ai1322-1035632",
+    "card_title": "구몬학습[구몬학습] AI 시대를 살아가는 힘, 그 바탕에 구몬이 있습니다. (꾸준함의 힘) 15s",
+    "onair": "12.01",
+    "registered_short": "12.04",
+    "brand": "구몬학습",
+    "campaign": null,
+    "registered_date": "2026-12-01",
+    "media_type": "공중파",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": "구몬학습",
+    "advertiser_code": "C000011005",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035635",
+        "url": "https://tvcf.co.kr/play/bi1355-1035635",
+        "brand": "구몬학습",
+        "campaign": null,
+        "card_title": "구몬학습[구몬학습] AI 시대를 살아가는 힘, 그 바탕에 구몬이 있습니다. (문제를 해결하는 힘) 15s"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-04T10:04:09.945619+09:00"
   },
   {
     "ad_id": "1035631",
@@ -3357,6 +3496,34 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-20T17:04:28.278334+09:00"
+  },
+  {
+    "ad_id": "1035804",
+    "prefix": "ai243",
+    "url": "https://tvcf.co.kr/play/ai243-1035804",
+    "card_title": "알바천국첫알바는 천국이지! 알바비 3배",
+    "onair": "11.19",
+    "registered_short": "12.03",
+    "brand": "알바천국",
+    "campaign": null,
+    "registered_date": "2026-11-19",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "알바천국",
+    "advertiser_code": "C000012625",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1035803",
+        "url": "https://tvcf.co.kr/play/bi232-1035803",
+        "brand": "알바천국",
+        "campaign": null,
+        "card_title": "알바천국첫알바는 천국이지!"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-04T10:04:09.945639+09:00"
   },
   {
     "ad_id": "1035430",
