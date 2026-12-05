@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T17:04:32.318666+09:00",
+  "updated_at": "2026-12-05T10:02:39.917061+09:00",
   "count": 319,
-  "x_count": 1174,
+  "x_count": 1182,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9153,6 +9153,54 @@
       "advertiser": "사치바이오",
       "status": "x",
       "updated_at": "2026-12-04T17:04:32.314961+09:00",
+      "auto": true
+    },
+    "1035956": {
+      "advertiser": "파리크라상",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.902708+09:00",
+      "auto": true
+    },
+    "1035953": {
+      "advertiser": "파리크라상",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.904319+09:00",
+      "auto": true
+    },
+    "1035952": {
+      "advertiser": "SKT",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.905904+09:00",
+      "auto": true
+    },
+    "1035950": {
+      "advertiser": "SKTelecom",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.907456+09:00",
+      "auto": true
+    },
+    "1035948": {
+      "advertiser": "SK telecom",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.909022+09:00",
+      "auto": true
+    },
+    "1035947": {
+      "advertiser": "면사랑",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.910572+09:00",
+      "auto": true
+    },
+    "1035924": {
+      "advertiser": "한국광고총연합회",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.912143+09:00",
+      "auto": true
+    },
+    "1035944": {
+      "advertiser": "기후에너지환경부",
+      "status": "x",
+      "updated_at": "2026-12-05T10:02:39.913698+09:00",
       "auto": true
     }
   }
