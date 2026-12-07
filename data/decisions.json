@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T17:02:28.888071+09:00",
+  "updated_at": "2026-12-07T17:05:24.115156+09:00",
   "count": 319,
-  "x_count": 1185,
+  "x_count": 1191,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9219,6 +9219,42 @@
       "advertiser": "이노셀젠헬스케어",
       "status": "x",
       "updated_at": "2026-12-06T17:02:28.883533+09:00",
+      "auto": true
+    },
+    "1036104": {
+      "advertiser": "PUBG",
+      "status": "x",
+      "updated_at": "2026-12-07T17:05:24.103695+09:00",
+      "auto": true
+    },
+    "1036073": {
+      "advertiser": "장스푸드",
+      "status": "x",
+      "updated_at": "2026-12-07T17:05:24.105298+09:00",
+      "auto": true
+    },
+    "1036051": {
+      "advertiser": "아주헬스케어",
+      "status": "x",
+      "updated_at": "2026-12-07T17:05:24.106931+09:00",
+      "auto": true
+    },
+    "1036064": {
+      "advertiser": "ARKO",
+      "status": "x",
+      "updated_at": "2026-12-07T17:05:24.108531+09:00",
+      "auto": true
+    },
+    "1035945": {
+      "advertiser": "경희사이버대학교",
+      "status": "x",
+      "updated_at": "2026-12-07T17:05:24.110129+09:00",
+      "auto": true
+    },
+    "1035962": {
+      "advertiser": "HYBE",
+      "status": "x",
+      "updated_at": "2026-12-07T17:05:24.111743+09:00",
       "auto": true
     }
   }
