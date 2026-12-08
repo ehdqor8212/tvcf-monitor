@@ -1,5 +1,94 @@
 [
   {
+    "ad_id": "1036117",
+    "prefix": "bi1179",
+    "url": "https://tvcf.co.kr/play/bi1179-1036117",
+    "card_title": "HD현대중공업조선소에 찾아온 뜻밖의 고객",
+    "onair": "12.07",
+    "registered_short": "12.08",
+    "brand": "HD현대중공업",
+    "campaign": null,
+    "registered_date": "2026-12-07",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "HD현대중공업",
+    "advertiser_code": "C000169399",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-08T10:03:22.772710+09:00"
+  },
+  {
+    "ad_id": "1036116",
+    "prefix": "ai1168",
+    "url": "https://tvcf.co.kr/play/ai1168-1036116",
+    "card_title": "아웃백스테이크하우스마침내 한 접시에, 랍스테이크 블랙라벨 씨즐링 에디션",
+    "onair": "12.07",
+    "registered_short": "12.08",
+    "brand": "아웃백스테이크하우스",
+    "campaign": null,
+    "registered_date": "2026-12-07",
+    "media_type": "디지털 범퍼",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "아웃백 스테이크하우스",
+    "advertiser_code": "C000030166",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036115",
+        "url": "https://tvcf.co.kr/play/bi1157-1036115",
+        "brand": "아웃백스테이크하우스",
+        "campaign": null,
+        "card_title": "아웃백스테이크하우스이 특별함은 오직 겨울에만, 점보 랍스테이크 토마호크 에디션"
+      },
+      {
+        "ad_id": "1036114",
+        "url": "https://tvcf.co.kr/play/ai1146-1036114",
+        "brand": "아웃백스테이크하우스",
+        "campaign": null,
+        "card_title": "아웃백스테이크하우스겨울에 태어난 스테이크 | 랍스테이크 블랙라벨 씨즐링 에디션"
+      },
+      {
+        "ad_id": "1036113",
+        "url": "https://tvcf.co.kr/play/bi1135-1036113",
+        "brand": "아웃백스테이크하우스",
+        "campaign": null,
+        "card_title": "아웃백스테이크하우스겨울에 태어난 스테이크 | 점보 랍스테이크 토마호크 에디션"
+      }
+    ],
+    "variant_count": 4,
+    "collected_at": "2026-12-08T10:03:22.772717+09:00"
+  },
+  {
+    "ad_id": "1036110",
+    "prefix": "ai2102",
+    "url": "https://tvcf.co.kr/play/ai2102-1036110",
+    "card_title": "한국농수산식품유통공사Taste of Wonder, K-Fresh",
+    "onair": "12.07",
+    "registered_short": "12.07",
+    "brand": "한국농수산식품유통공사",
+    "campaign": null,
+    "registered_date": "2026-12-07",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "한국농수산식품유통공사 ",
+    "advertiser_code": "C000019400",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036109",
+        "url": "https://tvcf.co.kr/play/bi291-1036109",
+        "brand": "한국농수산식품유통공사",
+        "campaign": null,
+        "card_title": "한국농수산식품유통공사Taste of Wonder, K-Heritage"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-08T10:03:22.772719+09:00"
+  },
+  {
     "ad_id": "1036104",
     "prefix": "ai245",
     "url": "https://tvcf.co.kr/play/ai245-1036104",
@@ -699,6 +788,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-03T17:03:19.797349+09:00"
+  },
+  {
+    "ad_id": "1036118",
+    "prefix": "ai1181",
+    "url": "https://tvcf.co.kr/play/ai1181-1036118",
+    "card_title": "또타락커지하철역에서 만나는 스마트 물품보관함 서비스",
+    "onair": "12.02",
+    "registered_short": "12.08",
+    "brand": "또타락커",
+    "campaign": null,
+    "registered_date": "2026-12-02",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "서울교통공사",
+    "advertiser_code": "C000166232",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-08T10:03:22.772702+09:00"
   },
   {
     "ad_id": "1035912",
@@ -10123,6 +10231,34 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-11-06T10:06:35.868643+09:00"
+  },
+  {
+    "ad_id": "1036107",
+    "prefix": "bi278",
+    "url": "https://tvcf.co.kr/play/bi278-1036107",
+    "card_title": "우리카드전월 실적 없는 2%할인! SUPER PASS한 카드생활｜모험(30s)",
+    "onair": "10.12",
+    "registered_short": "12.07",
+    "brand": "우리카드",
+    "campaign": null,
+    "registered_date": "2026-10-12",
+    "media_type": "디지털(인터넷)",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "우리카드",
+    "advertiser_code": "C000001544",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036108",
+        "url": "https://tvcf.co.kr/play/ai289-1036108",
+        "brand": "우리카드",
+        "campaign": null,
+        "card_title": "우리카드전월 실적 없는 2%할인! SUPER PASS한 카드생활｜항해(30s)"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-08T10:03:22.772722+09:00"
   },
   {
     "ad_id": "1033246",

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T17:05:24.115156+09:00",
+  "updated_at": "2026-12-08T10:03:22.843961+09:00",
   "count": 319,
-  "x_count": 1191,
+  "x_count": 1194,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9255,6 +9255,24 @@
       "advertiser": "HYBE",
       "status": "x",
       "updated_at": "2026-12-07T17:05:24.111743+09:00",
+      "auto": true
+    },
+    "1036118": {
+      "advertiser": "서울교통공사",
+      "status": "x",
+      "updated_at": "2026-12-08T10:03:22.832988+09:00",
+      "auto": true
+    },
+    "1036117": {
+      "advertiser": "HD현대중공업",
+      "status": "x",
+      "updated_at": "2026-12-08T10:03:22.835587+09:00",
+      "auto": true
+    },
+    "1036110": {
+      "advertiser": "한국농수산식품유통공사 ",
+      "status": "x",
+      "updated_at": "2026-12-08T10:03:22.838191+09:00",
       "auto": true
     }
   }
