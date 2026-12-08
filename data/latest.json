@@ -1,138 +1,177 @@
 {
-  "run_at": "2026-12-08T10:03:22.771839+09:00",
-  "count": 5,
-  "count_total_before_dedup": 10,
+  "run_at": "2026-12-08T17:04:08.494348+09:00",
+  "count": 6,
+  "count_total_before_dedup": 14,
   "new_ads": [
     {
-      "ad_id": "1036118",
-      "prefix": "ai1181",
-      "url": "https://tvcf.co.kr/play/ai1181-1036118",
-      "card_title": "또타락커지하철역에서 만나는 스마트 물품보관함 서비스",
-      "onair": "12.02",
+      "ad_id": "1036139",
+      "prefix": "bi1394",
+      "url": "https://tvcf.co.kr/play/bi1394-1036139",
+      "card_title": "참빛그룹하노이 경마장 프로젝트 추진 경과",
+      "onair": "10.01",
       "registered_short": "12.08",
-      "brand": "또타락커",
+      "brand": "참빛그룹",
       "campaign": null,
-      "registered_date": "2026-12-02",
-      "media_type": "디지털(인터넷)",
+      "registered_date": "2026-10-01",
+      "media_type": "전시",
       "main_category": "관공서/단체/공익/기업PR",
       "sub_categories": [],
-      "advertiser": "서울교통공사",
-      "advertiser_code": "C000166232",
+      "advertiser": "참빛그룹",
+      "advertiser_code": "4336567",
       "advertiser_fallback": false,
-      "variant_count": 1
+      "variants": [
+        {
+          "ad_id": "1036138",
+          "url": "https://tvcf.co.kr/play/ai1383-1036138",
+          "brand": "참빛그룹",
+          "campaign": null,
+          "card_title": "참빛그룹기업 홍보 영상"
+        }
+      ],
+      "variant_count": 2
     },
     {
-      "ad_id": "1036117",
-      "prefix": "bi1179",
-      "url": "https://tvcf.co.kr/play/bi1179-1036117",
-      "card_title": "HD현대중공업조선소에 찾아온 뜻밖의 고객",
-      "onair": "12.07",
+      "ad_id": "1036136",
+      "prefix": "ai1361",
+      "url": "https://tvcf.co.kr/play/ai1361-1036136",
+      "card_title": "써브웨이추운데 따뜻한 광수 씨의 비결?!",
+      "onair": "12.08",
       "registered_short": "12.08",
-      "brand": "HD현대중공업",
+      "brand": "써브웨이",
       "campaign": null,
-      "registered_date": "2026-12-07",
+      "registered_date": "2026-12-08",
       "media_type": "디지털(인터넷)",
-      "main_category": "관공서/단체/공익/기업PR",
-      "sub_categories": [],
-      "advertiser": "HD현대중공업",
-      "advertiser_code": "C000169399",
-      "advertiser_fallback": false,
-      "variant_count": 1
-    },
-    {
-      "ad_id": "1036116",
-      "prefix": "ai1168",
-      "url": "https://tvcf.co.kr/play/ai1168-1036116",
-      "card_title": "아웃백스테이크하우스마침내 한 접시에, 랍스테이크 블랙라벨 씨즐링 에디션",
-      "onair": "12.07",
-      "registered_short": "12.08",
-      "brand": "아웃백스테이크하우스",
-      "campaign": null,
-      "registered_date": "2026-12-07",
-      "media_type": "디지털 범퍼",
       "main_category": "식품/제과",
       "sub_categories": [],
-      "advertiser": "아웃백 스테이크하우스",
-      "advertiser_code": "C000030166",
+      "advertiser": "써브웨이코리아",
+      "advertiser_code": "C000012475",
       "advertiser_fallback": false,
       "variants": [
         {
-          "ad_id": "1036115",
-          "url": "https://tvcf.co.kr/play/bi1157-1036115",
-          "brand": "아웃백스테이크하우스",
+          "ad_id": "1036133",
+          "url": "https://tvcf.co.kr/play/bi1337-1036133",
+          "brand": "써브웨이",
           "campaign": null,
-          "card_title": "아웃백스테이크하우스이 특별함은 오직 겨울에만, 점보 랍스테이크 토마호크 에디션"
+          "card_title": "써브웨이두 번 구워, 두 배로 따뜻하게 (6s ver.)"
         },
         {
-          "ad_id": "1036114",
-          "url": "https://tvcf.co.kr/play/ai1146-1036114",
-          "brand": "아웃백스테이크하우스",
+          "ad_id": "1036134",
+          "url": "https://tvcf.co.kr/play/ai1348-1036134",
+          "brand": "써브웨이",
           "campaign": null,
-          "card_title": "아웃백스테이크하우스겨울에 태어난 스테이크 | 랍스테이크 블랙라벨 씨즐링 에디션"
+          "card_title": "써브웨이두 번 구워, 두 배로 따뜻하게 (15s ver.)"
         },
         {
-          "ad_id": "1036113",
-          "url": "https://tvcf.co.kr/play/bi1135-1036113",
-          "brand": "아웃백스테이크하우스",
+          "ad_id": "1036132",
+          "url": "https://tvcf.co.kr/play/ai1326-1036132",
+          "brand": "써브웨이",
           "campaign": null,
-          "card_title": "아웃백스테이크하우스겨울에 태어난 스테이크 | 점보 랍스테이크 토마호크 에디션"
+          "card_title": "써브웨이이 필리를 이광수 씨에게 바칩니다"
+        },
+        {
+          "ad_id": "1036127",
+          "url": "https://tvcf.co.kr/play/bi1271-1036127",
+          "brand": "써브웨이",
+          "campaign": null,
+          "card_title": "써브웨이써브웨이 필리 치즈스테이크 컬렉션 캠페인"
+        },
+        {
+          "ad_id": "1036126",
+          "url": "https://tvcf.co.kr/play/ai1269-1036126",
+          "brand": "써브웨이",
+          "campaign": null,
+          "card_title": "써브웨이써브웨이 필리 치즈스테이크 컬렉션 캠페인"
+        },
+        {
+          "ad_id": "1036125",
+          "url": "https://tvcf.co.kr/play/bi1258-1036125",
+          "brand": "써브웨이",
+          "campaign": null,
+          "card_title": "써브웨이써브웨이 필리 치즈스테이크 컬렉션 캠페인"
         }
       ],
-      "variant_count": 4
+      "variant_count": 7
     },
     {
-      "ad_id": "1036110",
-      "prefix": "ai2102",
-      "url": "https://tvcf.co.kr/play/ai2102-1036110",
-      "card_title": "한국농수산식품유통공사Taste of Wonder, K-Fresh",
+      "ad_id": "1036131",
+      "prefix": "bi1315",
+      "url": "https://tvcf.co.kr/play/bi1315-1036131",
+      "card_title": "삼성증권너 절세는 하고 다니냐?? [삼시세끼, 느와르]",
       "onair": "12.07",
-      "registered_short": "12.07",
-      "brand": "한국농수산식품유통공사",
+      "registered_short": "12.08",
+      "brand": "삼성증권",
+      "campaign": null,
+      "registered_date": "2026-12-07",
+      "media_type": "케이블",
+      "main_category": "금융/보험",
+      "sub_categories": [],
+      "advertiser": "삼성증권",
+      "advertiser_code": "C000001260",
+      "advertiser_fallback": false,
+      "variant_count": 1
+    },
+    {
+      "ad_id": "1036130",
+      "prefix": "ai2304",
+      "url": "https://tvcf.co.kr/play/ai2304-1036130",
+      "card_title": "비상교육 온리원 라이브공부가 진짜 습관이 되는 전과목 라이브 수업",
+      "onair": "12.07",
+      "registered_short": "12.08",
+      "brand": "비상교육 온리원 라이브",
       "campaign": null,
       "registered_date": "2026-12-07",
       "media_type": "디지털(인터넷)",
-      "main_category": "관공서/단체/공익/기업PR",
+      "main_category": "출판/교육/문화",
       "sub_categories": [],
-      "advertiser": "한국농수산식품유통공사 ",
-      "advertiser_code": "C000019400",
+      "advertiser": "비상교육",
+      "advertiser_code": "C000010542",
       "advertiser_fallback": false,
       "variants": [
         {
-          "ad_id": "1036109",
-          "url": "https://tvcf.co.kr/play/bi291-1036109",
-          "brand": "한국농수산식품유통공사",
+          "ad_id": "1036129",
+          "url": "https://tvcf.co.kr/play/bi1293-1036129",
+          "brand": "비상교육 온리원 라이브",
           "campaign": null,
-          "card_title": "한국농수산식품유통공사Taste of Wonder, K-Heritage"
+          "card_title": "비상교육 온리원 라이브매일 같은 시간, 같은 자리에서! 공부가 진짜 습관이 되는 라이브 수업"
         }
       ],
       "variant_count": 2
     },
     {
-      "ad_id": "1036107",
-      "prefix": "bi278",
-      "url": "https://tvcf.co.kr/play/bi278-1036107",
-      "card_title": "우리카드전월 실적 없는 2%할인! SUPER PASS한 카드생활｜모험(30s)",
-      "onair": "10.12",
-      "registered_short": "12.07",
-      "brand": "우리카드",
+      "ad_id": "1035980",
+      "prefix": "ai2808",
+      "url": "https://tvcf.co.kr/play/ai2808-1035980",
+      "card_title": "한국문화예술위원회예술의 내일을 이어 대한민국의 내일을 더 풍요롭게, 우리 삶에 예술을",
+      "onair": "12.04",
+      "registered_short": "12.08",
+      "brand": "한국문화예술위원회",
       "campaign": null,
-      "registered_date": "2026-10-12",
-      "media_type": "디지털(인터넷)",
-      "main_category": "금융/보험",
+      "registered_date": "2026-12-04",
+      "media_type": "공중파",
+      "main_category": "관공서/단체/공익/기업PR",
       "sub_categories": [],
-      "advertiser": "우리카드",
-      "advertiser_code": "C000001544",
+      "advertiser": "한국문화예술위원회",
+      "advertiser_code": "C000011844",
       "advertiser_fallback": false,
-      "variants": [
-        {
-          "ad_id": "1036108",
-          "url": "https://tvcf.co.kr/play/ai289-1036108",
-          "brand": "우리카드",
-          "campaign": null,
-          "card_title": "우리카드전월 실적 없는 2%할인! SUPER PASS한 카드생활｜항해(30s)"
-        }
-      ],
-      "variant_count": 2
+      "variant_count": 1
+    },
+    {
+      "ad_id": "1036103",
+      "prefix": "bi234",
+      "url": "https://tvcf.co.kr/play/bi234-1036103",
+      "card_title": "콜대원콜대원 감기의 소리를 찾아서 - 주전자 30\"",
+      "onair": "12.07",
+      "registered_short": "12.07",
+      "brand": "콜대원",
+      "campaign": null,
+      "registered_date": "2026-12-07",
+      "media_type": "케이블",
+      "main_category": "제약/의료/복지",
+      "sub_categories": [],
+      "advertiser": "대원제약",
+      "advertiser_code": "C000011360",
+      "advertiser_fallback": false,
+      "variant_count": 1
     }
   ]
 }
