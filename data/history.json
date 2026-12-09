@@ -1,5 +1,68 @@
 [
   {
+    "ad_id": "1036156",
+    "prefix": "ai1563",
+    "url": "https://tvcf.co.kr/play/ai1563-1036156",
+    "card_title": "리프테라2[아스테라시스] 2026 리프테라2 X 장다아 [네잎클로버] 처음은 늘 소중하니까",
+    "onair": "12.08",
+    "registered_short": "12.09",
+    "brand": "리프테라2",
+    "campaign": null,
+    "registered_date": "2026-12-08",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "아스테라시스",
+    "advertiser_code": "C000169587",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036155",
+        "url": "https://tvcf.co.kr/play/bi1552-1036155",
+        "brand": "리프테라2",
+        "campaign": null,
+        "card_title": "리프테라2[아스테라시스] 2026 리프테라2 X 장다아 [핑크노을] 처음은 늘 기다려지니까"
+      },
+      {
+        "ad_id": "1036154",
+        "url": "https://tvcf.co.kr/play/ai1541-1036154",
+        "brand": "리프테라2",
+        "campaign": null,
+        "card_title": "리프테라2[아스테라시스] 2026 리프테라2 X 장다아 [네잎클로버] 처음은 늘 소중하니까"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-09T10:03:31.053168+09:00"
+  },
+  {
+    "ad_id": "1036153",
+    "prefix": "bi1539",
+    "url": "https://tvcf.co.kr/play/bi1539-1036153",
+    "card_title": "이보 ICL각막까지 생각한 시력교정",
+    "onair": "12.08",
+    "registered_short": "12.08",
+    "brand": "이보 ICL",
+    "campaign": null,
+    "registered_date": "2026-12-08",
+    "media_type": "디지털(인터넷)",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variants": [
+      {
+        "ad_id": "1036152",
+        "url": "https://tvcf.co.kr/play/ai1528-1036152",
+        "brand": "이보 ICL",
+        "campaign": null,
+        "card_title": "이보 ICL각막까지 생각한 시력교정"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-09T10:03:31.053171+09:00"
+  },
+  {
     "ad_id": "1036136",
     "prefix": "ai1361",
     "url": "https://tvcf.co.kr/play/ai1361-1036136",
@@ -727,6 +790,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-04T17:04:32.264335+09:00"
+  },
+  {
+    "ad_id": "1036159",
+    "prefix": "bi1596",
+    "url": "https://tvcf.co.kr/play/bi1596-1036159",
+    "card_title": "파리바게뜨베리밤과 함께한 달콤한 겨울, Happiest with Mark Lee (마크리)ㅣShorts",
+    "onair": "12.03",
+    "registered_short": "12.09",
+    "brand": "파리바게뜨",
+    "campaign": null,
+    "registered_date": "2026-12-03",
+    "media_type": "디지털 범퍼",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "파리크라상",
+    "advertiser_code": "C000001390",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-09T10:03:31.053162+09:00"
   },
   {
     "ad_id": "1035956",
@@ -5066,6 +5148,104 @@
     "collected_at": "2026-11-19T17:06:55.770915+09:00"
   },
   {
+    "ad_id": "1036171",
+    "prefix": "bi1719",
+    "url": "https://tvcf.co.kr/play/bi1719-1036171",
+    "card_title": "노르디스크노르디스크윈터",
+    "onair": "11.18",
+    "registered_short": "12.09",
+    "brand": "노르디스크",
+    "campaign": null,
+    "registered_date": "2026-11-18",
+    "media_type": "디지털 범퍼",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "노르디스크",
+    "advertiser_code": "C000165948",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036170",
+        "url": "https://tvcf.co.kr/play/ai2708-1036170",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036169",
+        "url": "https://tvcf.co.kr/play/bi1697-1036169",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036168",
+        "url": "https://tvcf.co.kr/play/ai1686-1036168",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036167",
+        "url": "https://tvcf.co.kr/play/bi1675-1036167",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036166",
+        "url": "https://tvcf.co.kr/play/ai1664-1036166",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036165",
+        "url": "https://tvcf.co.kr/play/bi1653-1036165",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036164",
+        "url": "https://tvcf.co.kr/play/ai1642-1036164",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036163",
+        "url": "https://tvcf.co.kr/play/bi1631-1036163",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036162",
+        "url": "https://tvcf.co.kr/play/ai1629-1036162",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036161",
+        "url": "https://tvcf.co.kr/play/bi1618-1036161",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      },
+      {
+        "ad_id": "1036160",
+        "url": "https://tvcf.co.kr/play/ai2607-1036160",
+        "brand": "노르디스크",
+        "campaign": null,
+        "card_title": "노르디스크노르디스크윈터"
+      }
+    ],
+    "variant_count": 12,
+    "collected_at": "2026-12-09T10:03:31.053151+09:00"
+  },
+  {
     "ad_id": "1034929",
     "prefix": "bi1292",
     "url": "https://tvcf.co.kr/play/bi1292-1034929",
@@ -6522,6 +6702,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-14T17:01:19.872826+09:00"
+  },
+  {
+    "ad_id": "1036158",
+    "prefix": "ai1585",
+    "url": "https://tvcf.co.kr/play/ai1585-1036158",
+    "card_title": "파리바게뜨#PLAY윈터팝 겨울을 팝하게ㅣTeaser 편",
+    "onair": "11.13",
+    "registered_short": "12.09",
+    "brand": "파리바게뜨",
+    "campaign": null,
+    "registered_date": "2026-11-13",
+    "media_type": "디지털 범퍼",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "파리크라상",
+    "advertiser_code": "C000001390",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-09T10:03:31.053165+09:00"
   },
   {
     "ad_id": "1035953",
