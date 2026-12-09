@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T10:03:31.134326+09:00",
+  "updated_at": "2026-12-09T17:04:03.906798+09:00",
   "count": 319,
-  "x_count": 1202,
+  "x_count": 1208,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9321,6 +9321,42 @@
       "advertiser": "이보 ICL",
       "status": "x",
       "updated_at": "2026-12-09T10:03:31.128318+09:00",
+      "auto": true
+    },
+    "1036189": {
+      "advertiser": "사치바이오",
+      "status": "x",
+      "updated_at": "2026-12-09T17:04:03.892477+09:00",
+      "auto": true
+    },
+    "1036184": {
+      "advertiser": "PinkTalk",
+      "status": "x",
+      "updated_at": "2026-12-09T17:04:03.894371+09:00",
+      "auto": true
+    },
+    "1036183": {
+      "advertiser": "SH서울주택도시공사",
+      "status": "x",
+      "updated_at": "2026-12-09T17:04:03.896270+09:00",
+      "auto": true
+    },
+    "1036178": {
+      "advertiser": "케어웰",
+      "status": "x",
+      "updated_at": "2026-12-09T17:04:03.898155+09:00",
+      "auto": true
+    },
+    "1036177": {
+      "advertiser": "CJ문화재단",
+      "status": "x",
+      "updated_at": "2026-12-09T17:04:03.900056+09:00",
+      "auto": true
+    },
+    "1036173": {
+      "advertiser": "충남문화관광재단",
+      "status": "x",
+      "updated_at": "2026-12-09T17:04:03.901959+09:00",
       "auto": true
     }
   }
