@@ -1,5 +1,43 @@
 [
   {
+    "ad_id": "1036205",
+    "prefix": "bi257",
+    "url": "https://tvcf.co.kr/play/bi257-1036205",
+    "card_title": "매일두유진영과 매일두유, 우리 매일 볼까?",
+    "onair": "12.09",
+    "registered_short": "12.09",
+    "brand": "매일두유",
+    "campaign": null,
+    "registered_date": "2026-12-09",
+    "media_type": "디지털 범퍼",
+    "main_category": "음료/기호식품",
+    "sub_categories": [],
+    "advertiser": "매일유업",
+    "advertiser_code": "C000001220",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-10T10:04:03.750412+09:00"
+  },
+  {
+    "ad_id": "1036201",
+    "prefix": "bi213",
+    "url": "https://tvcf.co.kr/play/bi213-1036201",
+    "card_title": "배달의민족 B마트먹고 싶을 때 바로!",
+    "onair": "12.09",
+    "registered_short": "12.09",
+    "brand": "배달의민족 B마트",
+    "campaign": null,
+    "registered_date": "2026-12-09",
+    "media_type": "케이블",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "배달의민족",
+    "advertiser_code": "C000071953",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-10T10:04:03.750416+09:00"
+  },
+  {
     "ad_id": "1036184",
     "prefix": "ai1844",
     "url": "https://tvcf.co.kr/play/ai1844-1036184",
@@ -206,6 +244,25 @@
     ],
     "variant_count": 7,
     "collected_at": "2026-12-08T17:04:08.495237+09:00"
+  },
+  {
+    "ad_id": "1036202",
+    "prefix": "ai224",
+    "url": "https://tvcf.co.kr/play/ai224-1036202",
+    "card_title": "카카오톡 선물하기나에게 주는 선물도 카카오톡 선물하기 [카메라]",
+    "onair": "12.07",
+    "registered_short": "12.09",
+    "brand": "카카오톡 선물하기",
+    "campaign": null,
+    "registered_date": "2026-12-07",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "카카오",
+    "advertiser_code": "C000012376",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-10T10:04:03.750414+09:00"
   },
   {
     "ad_id": "1036189",
@@ -4222,6 +4279,25 @@
     "collected_at": "2026-11-24T17:02:39.378922+09:00"
   },
   {
+    "ad_id": "1036213",
+    "prefix": "bi1136",
+    "url": "https://tvcf.co.kr/play/bi1136-1036213",
+    "card_title": "디어랩스칭찬이 불러온 오해｜추성훈 X 디어랩스",
+    "onair": "11.23",
+    "registered_short": "12.09",
+    "brand": "디어랩스",
+    "campaign": null,
+    "registered_date": "2026-11-23",
+    "media_type": "디지털 범퍼",
+    "main_category": "생활/가정용품",
+    "sub_categories": [],
+    "advertiser": "디어랩스",
+    "advertiser_code": "C000169925",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-10T10:04:03.750404+09:00"
+  },
+  {
     "ad_id": "1035671",
     "prefix": "bi1715",
     "url": "https://tvcf.co.kr/play/bi1715-1035671",
@@ -5425,6 +5501,25 @@
     ],
     "variant_count": 12,
     "collected_at": "2026-12-09T10:03:31.053151+09:00"
+  },
+  {
+    "ad_id": "1036168",
+    "prefix": "ai1686",
+    "url": "https://tvcf.co.kr/play/ai1686-1036168",
+    "card_title": "노르디스크노르디스크윈터",
+    "onair": "11.18",
+    "registered_short": "12.09",
+    "brand": "노르디스크",
+    "campaign": null,
+    "registered_date": "2026-11-18",
+    "media_type": "디지털 범퍼",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "노르디스크",
+    "advertiser_code": "C000165948",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-10T10:04:03.750418+09:00"
   },
   {
     "ad_id": "1034929",
@@ -8231,6 +8326,34 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-11-10T10:02:32.509400+09:00"
+  },
+  {
+    "ad_id": "1036215",
+    "prefix": "bi1158",
+    "url": "https://tvcf.co.kr/play/bi1158-1036215",
+    "card_title": "틱톡힙합에 도전한 존박 근황",
+    "onair": "11.09",
+    "registered_short": "12.09",
+    "brand": "틱톡",
+    "campaign": null,
+    "registered_date": "2026-11-09",
+    "media_type": "디지털 범퍼",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "틱톡 TikTok Korea",
+    "advertiser_code": "C000163567",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036214",
+        "url": "https://tvcf.co.kr/play/ai1147-1036214",
+        "brand": "틱톡",
+        "campaign": null,
+        "card_title": "틱톡타코 먹방 20년차, 존박 근황"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-10T10:04:03.750394+09:00"
   },
   {
     "ad_id": "1034825",
@@ -30518,6 +30641,41 @@
     "collected_at": "2026-07-12T10:01:36.968959+09:00"
   },
   {
+    "ad_id": "1036208",
+    "prefix": "ai281",
+    "url": "https://tvcf.co.kr/play/ai281-1036208",
+    "card_title": "코웨이이래서 곽선영 하는구나 곽선영 비하인드.zip",
+    "onair": "07.10",
+    "registered_short": "12.09",
+    "brand": "코웨이",
+    "campaign": null,
+    "registered_date": "2026-07-10",
+    "media_type": "디지털 범퍼",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "코웨이",
+    "advertiser_code": "C000004037",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036207",
+        "url": "https://tvcf.co.kr/play/bi279-1036207",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이본업 천재 여기 있습니다 장승조 비하인드.zip"
+      },
+      {
+        "ad_id": "1036206",
+        "url": "https://tvcf.co.kr/play/ai268-1036206",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이뮤지컬 '더매너' 메이킹필름 대공개"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-10T10:04:03.750409+09:00"
+  },
+  {
     "ad_id": "1028120",
     "prefix": "ai2203",
     "url": "https://tvcf.co.kr/play/ai2203-1028120",
@@ -38644,6 +38802,48 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-06-19T12:03:43.322305+09:00"
+  },
+  {
+    "ad_id": "1036212",
+    "prefix": "ai1125",
+    "url": "https://tvcf.co.kr/play/ai1125-1036212",
+    "card_title": "코웨이(무음) 뮤지컬 더매너 | 무빙 포스터_백승렬",
+    "onair": "06.18",
+    "registered_short": "12.09",
+    "brand": "코웨이",
+    "campaign": null,
+    "registered_date": "2026-06-18",
+    "media_type": "디지털 범퍼",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "코웨이",
+    "advertiser_code": "C000004037",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036211",
+        "url": "https://tvcf.co.kr/play/bi1114-1036211",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이(무음) 뮤지컬 더매너 | 무빙 포스터_성민재"
+      },
+      {
+        "ad_id": "1036210",
+        "url": "https://tvcf.co.kr/play/ai2103-1036210",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이(무음) 뮤지컬 더매너 | 무빙 포스터_장승조"
+      },
+      {
+        "ad_id": "1036209",
+        "url": "https://tvcf.co.kr/play/bi292-1036209",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이(무음) 뮤지컬 더매너 | 무빙 포스터_곽선영"
+      }
+    ],
+    "variant_count": 4,
+    "collected_at": "2026-12-10T10:04:03.750407+09:00"
   },
   {
     "ad_id": "1023605",
