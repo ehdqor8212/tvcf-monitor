@@ -1,5 +1,109 @@
 [
   {
+    "ad_id": "1036279",
+    "prefix": "bi1799",
+    "url": "https://tvcf.co.kr/play/bi1799-1036279",
+    "card_title": "KBS고맙습니다 사랑합니다",
+    "onair": "12.10",
+    "registered_short": "12.11",
+    "brand": "KBS",
+    "campaign": null,
+    "registered_date": "2026-12-10",
+    "media_type": "공중파",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": "KBS",
+    "advertiser_code": "C000003995",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-11T10:04:14.004116+09:00"
+  },
+  {
+    "ad_id": "1036270",
+    "prefix": "ai2709",
+    "url": "https://tvcf.co.kr/play/ai2709-1036270",
+    "card_title": "SK하이닉스[SAINTA] Coming Soon",
+    "onair": "12.10",
+    "registered_short": "12.11",
+    "brand": "SK하이닉스",
+    "campaign": null,
+    "registered_date": "2026-12-10",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "SK하이닉스",
+    "advertiser_code": "C000012696",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-11T10:04:14.004125+09:00"
+  },
+  {
+    "ad_id": "1036263",
+    "prefix": "bi1632",
+    "url": "https://tvcf.co.kr/play/bi1632-1036263",
+    "card_title": "FC 온라인아일릿의 얼렁뚱땅 스카우터",
+    "onair": "12.10",
+    "registered_short": "12.11",
+    "brand": "FC 온라인",
+    "campaign": null,
+    "registered_date": "2026-12-10",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "넥슨",
+    "advertiser_code": "C000010247",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-11T10:04:14.004126+09:00"
+  },
+  {
+    "ad_id": "1036245",
+    "prefix": "bi1452",
+    "url": "https://tvcf.co.kr/play/bi1452-1036245",
+    "card_title": "한돈[한돈X허미미] 세계적 선수 가장 가까이에 (Full)",
+    "onair": "12.10",
+    "registered_short": "12.10",
+    "brand": "한돈",
+    "campaign": null,
+    "registered_date": "2026-12-10",
+    "media_type": "디지털(인터넷)",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "한돈자조금관리위원회",
+    "advertiser_code": "C000010980",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036255",
+        "url": "https://tvcf.co.kr/play/bi1553-1036255",
+        "brand": "한돈",
+        "campaign": null,
+        "card_title": "한돈[한돈X허미미] 세계적 선수 가장 가까이에 (30s)"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-11T10:04:14.004132+09:00"
+  },
+  {
+    "ad_id": "1036241",
+    "prefix": "bi1417",
+    "url": "https://tvcf.co.kr/play/bi1417-1036241",
+    "card_title": "굽네파떡치 정식 출시",
+    "onair": "12.10",
+    "registered_short": "12.10",
+    "brand": "굽네",
+    "campaign": null,
+    "registered_date": "2026-12-10",
+    "media_type": "디지털(인터넷)",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "굽네",
+    "advertiser_code": "C000163155",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-11T10:04:14.004131+09:00"
+  },
+  {
     "ad_id": "1036216",
     "prefix": "ai1169",
     "url": "https://tvcf.co.kr/play/ai1169-1036216",
@@ -263,6 +367,41 @@
     ],
     "variant_count": 7,
     "collected_at": "2026-12-08T17:04:08.495237+09:00"
+  },
+  {
+    "ad_id": "1036225",
+    "prefix": "bi1259",
+    "url": "https://tvcf.co.kr/play/bi1259-1036225",
+    "card_title": "레딜니코틴은 제로, 타격감은 제대로.",
+    "onair": "12.07",
+    "registered_short": "12.10",
+    "brand": "레딜",
+    "campaign": null,
+    "registered_date": "2026-12-07",
+    "media_type": "디지털(인터넷)",
+    "main_category": "음료/기호식품",
+    "sub_categories": [],
+    "advertiser": "레딜",
+    "advertiser_code": "4337554",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036224",
+        "url": "https://tvcf.co.kr/play/ai1248-1036224",
+        "brand": "레딜",
+        "campaign": null,
+        "card_title": "레딜니코틴은 제로, 타격감은 제대로."
+      },
+      {
+        "ad_id": "1036223",
+        "url": "https://tvcf.co.kr/play/bi1237-1036223",
+        "brand": "레딜",
+        "campaign": null,
+        "card_title": "레딜니코틴은 제로, 타격감은 제대로."
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-11T10:04:14.004128+09:00"
   },
   {
     "ad_id": "1036202",
@@ -3040,6 +3179,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-11-30T17:06:28.489263+09:00"
+  },
+  {
+    "ad_id": "1036235",
+    "prefix": "bi1351",
+    "url": "https://tvcf.co.kr/play/bi1351-1036235",
+    "card_title": "기아팥붕, 슈붕보다 소중한 건",
+    "onair": "11.28",
+    "registered_short": "12.10",
+    "brand": "기아",
+    "campaign": null,
+    "registered_date": "2026-11-28",
+    "media_type": "디지털(인터넷)",
+    "main_category": "자동차/정유",
+    "sub_categories": [],
+    "advertiser": "기아",
+    "advertiser_code": "C000001133",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-11T10:04:14.004129+09:00"
   },
   {
     "ad_id": "1035456",
@@ -10788,6 +10946,55 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-09T10:02:33.036641+09:00"
+  },
+  {
+    "ad_id": "1036265",
+    "prefix": "bi1654",
+    "url": "https://tvcf.co.kr/play/bi1654-1036265",
+    "card_title": "아큐브 오아시스아큐브 with 코르티스 1.5",
+    "onair": "10.16",
+    "registered_short": "12.11",
+    "brand": "아큐브 오아시스",
+    "campaign": null,
+    "registered_date": "2026-10-16",
+    "media_type": "디지털(인터넷)",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": "한국존슨앤드존슨",
+    "advertiser_code": "C000001424",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036267",
+        "url": "https://tvcf.co.kr/play/bi1676-1036267",
+        "brand": "아큐브 오아시스",
+        "campaign": null,
+        "card_title": "아큐브 오아시스아큐브 with 코르티스 1.5"
+      },
+      {
+        "ad_id": "1036268",
+        "url": "https://tvcf.co.kr/play/ai1687-1036268",
+        "brand": "아큐브 오아시스",
+        "campaign": null,
+        "card_title": "아큐브 오아시스아큐브 with 코르티스 1.5"
+      },
+      {
+        "ad_id": "1036269",
+        "url": "https://tvcf.co.kr/play/bi1698-1036269",
+        "brand": "아큐브 오아시스",
+        "campaign": null,
+        "card_title": "아큐브 오아시스아큐브 with 코르티스 1.5"
+      },
+      {
+        "ad_id": "1036266",
+        "url": "https://tvcf.co.kr/play/ai1665-1036266",
+        "brand": "아큐브 오아시스",
+        "campaign": null,
+        "card_title": "아큐브 오아시스아큐브 with 코르티스 1.5"
+      }
+    ],
+    "variant_count": 5,
+    "collected_at": "2026-12-11T10:04:14.004123+09:00"
   },
   {
     "ad_id": "1035171",

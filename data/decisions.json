@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T17:01:58.530829+09:00",
+  "updated_at": "2026-12-11T10:04:14.050296+09:00",
   "count": 319,
-  "x_count": 1213,
+  "x_count": 1218,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9387,6 +9387,36 @@
       "advertiser": "바이어스도르프 ",
       "status": "x",
       "updated_at": "2026-12-10T17:01:58.525164+09:00",
+      "auto": true
+    },
+    "1036279": {
+      "advertiser": "KBS",
+      "status": "x",
+      "updated_at": "2026-12-11T10:04:14.041217+09:00",
+      "auto": true
+    },
+    "1036270": {
+      "advertiser": "SK하이닉스",
+      "status": "x",
+      "updated_at": "2026-12-11T10:04:14.042689+09:00",
+      "auto": true
+    },
+    "1036225": {
+      "advertiser": "레딜",
+      "status": "x",
+      "updated_at": "2026-12-11T10:04:14.044102+09:00",
+      "auto": true
+    },
+    "1036241": {
+      "advertiser": "굽네",
+      "status": "x",
+      "updated_at": "2026-12-11T10:04:14.045539+09:00",
+      "auto": true
+    },
+    "1036245": {
+      "advertiser": "한돈자조금관리위원회",
+      "status": "x",
+      "updated_at": "2026-12-11T10:04:14.046962+09:00",
       "auto": true
     }
   }
