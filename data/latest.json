@@ -1,114 +1,8 @@
 {
-  "run_at": "2026-12-11T17:03:21.822192+09:00",
-  "count": 7,
-  "count_total_before_dedup": 11,
+  "run_at": "2026-12-12T10:01:33.228054+09:00",
+  "count": 2,
+  "count_total_before_dedup": 2,
   "new_ads": [
-    {
-      "ad_id": "1036361",
-      "prefix": "bi1611",
-      "url": "https://tvcf.co.kr/play/bi1611-1036361",
-      "card_title": "도미노피자도미노 먹방 원탑은? 원이vs미나미!",
-      "onair": "12.11",
-      "registered_short": "12.11",
-      "brand": "도미노피자",
-      "campaign": null,
-      "registered_date": "2026-12-11",
-      "media_type": "디지털(인터넷)",
-      "main_category": "식품/제과",
-      "sub_categories": [],
-      "advertiser": "도미노피자",
-      "advertiser_code": "C000007488",
-      "advertiser_fallback": false,
-      "variants": [
-        {
-          "ad_id": "1036362",
-          "url": "https://tvcf.co.kr/play/ai1622-1036362",
-          "brand": "도미노피자",
-          "campaign": null,
-          "card_title": "도미노피자피자 먹방은 역시 메이vs리브vs제나!"
-        },
-        {
-          "ad_id": "1036360",
-          "url": "https://tvcf.co.kr/play/ai2609-1036360",
-          "brand": "도미노피자",
-          "campaign": null,
-          "card_title": "도미노피자와구와구.라구라구! _15”"
-        }
-      ],
-      "variant_count": 3
-    },
-    {
-      "ad_id": "1036352",
-      "prefix": "ai1521",
-      "url": "https://tvcf.co.kr/play/ai1521-1036352",
-      "card_title": "도미노피자와구와구.라구라구! _30”",
-      "onair": "12.10",
-      "registered_short": "12.11",
-      "brand": "도미노피자",
-      "campaign": null,
-      "registered_date": "2026-12-10",
-      "media_type": "케이블",
-      "main_category": "식품/제과",
-      "sub_categories": [],
-      "advertiser": "도미노피자",
-      "advertiser_code": "C000007488",
-      "advertiser_fallback": false,
-      "variant_count": 1
-    },
-    {
-      "ad_id": "1036331",
-      "prefix": "bi1317",
-      "url": "https://tvcf.co.kr/play/bi1317-1036331",
-      "card_title": "하나투어밍글러의 세계에 오신 것을 환영합니다 | 하나투어 밍글링 투어 [본편]",
-      "onair": "12.10",
-      "registered_short": "12.11",
-      "brand": "하나투어",
-      "campaign": null,
-      "registered_date": "2026-12-10",
-      "media_type": "디지털(인터넷)",
-      "main_category": "서비스/유통/레저",
-      "sub_categories": [],
-      "advertiser": "하나투어",
-      "advertiser_code": "C000006051",
-      "advertiser_fallback": false,
-      "variants": [
-        {
-          "ad_id": "1036323",
-          "url": "https://tvcf.co.kr/play/bi1238-1036323",
-          "brand": "하나투어",
-          "campaign": null,
-          "card_title": "하나투어혼자 떠나면 새로운 여행이 펼쳐진다 | 하나투어 밍글링 투어 [티저]"
-        }
-      ],
-      "variant_count": 2
-    },
-    {
-      "ad_id": "1036316",
-      "prefix": "ai1161",
-      "url": "https://tvcf.co.kr/play/ai1161-1036316",
-      "card_title": "롯데리아바삭감튀파들 영상을 보떼요…! 흐물감튀파들 두번 보떼요!",
-      "onair": "12.11",
-      "registered_short": "12.11",
-      "brand": "롯데리아",
-      "campaign": null,
-      "registered_date": "2026-12-11",
-      "media_type": "디지털(인터넷)",
-      "main_category": "식품/제과",
-      "sub_categories": [],
-      "advertiser": "롯데리아",
-      "advertiser_code": "C000001210",
-      "advertiser_fallback": false,
-      "variants": [
-        {
-          "ad_id": "1036329",
-          "url": "https://tvcf.co.kr/play/bi1295-1036329",
-          "brand": "롯데리아",
-          "campaign": null,
-          "card_title": "롯데리아바삭감튀파들 영상을 보떼요…! 흐물감튀파들 두번 보떼요!"
-        }
-      ],
-      "variant_count": 2
-    },
     {
       "ad_id": "1036353",
       "prefix": "bi1532",
@@ -128,38 +22,20 @@
       "variant_count": 1
     },
     {
-      "ad_id": "1036128",
-      "prefix": "ai1282",
-      "url": "https://tvcf.co.kr/play/ai1282-1036128",
-      "card_title": "정관장 이너제틱 항산화·콜라겐항산화부터 관리해야 진짜 이너케어",
-      "onair": "12.11",
-      "registered_short": "12.11",
-      "brand": "정관장 이너제틱 항산화·콜라겐",
-      "campaign": null,
-      "registered_date": "2026-12-11",
-      "media_type": "디지털(인터넷)",
-      "main_category": "제약/의료/복지",
-      "sub_categories": [],
-      "advertiser": "한국인삼공사",
-      "advertiser_code": "C000007458",
-      "advertiser_fallback": false,
-      "variant_count": 1
-    },
-    {
-      "ad_id": "1036213",
-      "prefix": "bi1136",
-      "url": "https://tvcf.co.kr/play/bi1136-1036213",
-      "card_title": "디어랩스칭찬이 불러온 오해｜추성훈 X 디어랩스",
-      "onair": "11.23",
+      "ad_id": "1036209",
+      "prefix": "bi292",
+      "url": "https://tvcf.co.kr/play/bi292-1036209",
+      "card_title": "코웨이(무음) 뮤지컬 더매너 | 무빙 포스터_곽선영",
+      "onair": "06.18",
       "registered_short": "12.09",
-      "brand": "디어랩스",
+      "brand": "코웨이",
       "campaign": null,
-      "registered_date": "2026-11-23",
+      "registered_date": "2026-06-18",
       "media_type": "디지털 범퍼",
-      "main_category": "생활/가정용품",
+      "main_category": "전기전자",
       "sub_categories": [],
-      "advertiser": "디어랩스",
-      "advertiser_code": "C000169925",
+      "advertiser": "코웨이",
+      "advertiser_code": "C000004037",
       "advertiser_fallback": false,
       "variant_count": 1
     }
