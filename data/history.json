@@ -1,5 +1,24 @@
 [
   {
+    "ad_id": "1036385",
+    "prefix": "bi1857",
+    "url": "https://tvcf.co.kr/play/bi1857-1036385",
+    "card_title": "정관장정관장 정축제",
+    "onair": "12.11",
+    "registered_short": "12.13",
+    "brand": "정관장",
+    "campaign": null,
+    "registered_date": "2026-12-11",
+    "media_type": "시보광고",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": "한국인삼공사",
+    "advertiser_code": "C000007458",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-13T10:01:22.125333+09:00"
+  },
+  {
     "ad_id": "1036361",
     "prefix": "bi1611",
     "url": "https://tvcf.co.kr/play/bi1611-1036361",
