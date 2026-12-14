@@ -1,5 +1,33 @@
 [
   {
+    "ad_id": "1036407",
+    "prefix": "bi272",
+    "url": "https://tvcf.co.kr/play/bi272-1036407",
+    "card_title": "세방그룹[2026] 세상을 바꾸는 움직임_세방그룹 15”",
+    "onair": "12.14",
+    "registered_short": "12.14",
+    "brand": "세방그룹",
+    "campaign": null,
+    "registered_date": "2026-12-14",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "세방전지",
+    "advertiser_code": "C000005568",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036408",
+        "url": "https://tvcf.co.kr/play/ai283-1036408",
+        "brand": "세방그룹",
+        "campaign": null,
+        "card_title": "세방그룹[2026] 세상을 바꾸는 움직임_세방그룹 30”"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-14T17:06:02.039698+09:00"
+  },
+  {
     "ad_id": "1036372",
     "prefix": "ai1723",
     "url": "https://tvcf.co.kr/play/ai1723-1036372",
@@ -17,6 +45,44 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-14T10:01:57.044050+09:00"
+  },
+  {
+    "ad_id": "1036412",
+    "prefix": "ai1127",
+    "url": "https://tvcf.co.kr/play/ai1127-1036412",
+    "card_title": "천마: 복수자들「복수합시다」TVC Full Ver.",
+    "onair": "12.13",
+    "registered_short": "12.14",
+    "brand": "천마: 복수자들",
+    "campaign": null,
+    "registered_date": "2026-12-13",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "Rays Network Limited",
+    "advertiser_code": "4339817",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-14T17:06:02.039696+09:00"
+  },
+  {
+    "ad_id": "1036410",
+    "prefix": "ai2105",
+    "url": "https://tvcf.co.kr/play/ai2105-1036410",
+    "card_title": "SBSHAPPY HOLIDAYS!",
+    "onair": "12.13",
+    "registered_short": "12.14",
+    "brand": "SBS",
+    "campaign": null,
+    "registered_date": "2026-12-13",
+    "media_type": "공중파",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": "SBS",
+    "advertiser_code": "C000005547",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-14T17:06:02.039700+09:00"
   },
   {
     "ad_id": "1036398",
@@ -57,6 +123,135 @@
     "collected_at": "2026-12-14T10:01:57.044053+09:00"
   },
   {
+    "ad_id": "1036383",
+    "prefix": "bi1835",
+    "url": "https://tvcf.co.kr/play/bi1835-1036383",
+    "card_title": "메이플스토리자유 전직 | 메이플스토리 SELECTION",
+    "onair": "12.12",
+    "registered_short": "12.14",
+    "brand": "메이플스토리",
+    "campaign": null,
+    "registered_date": "2026-12-12",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "넥슨",
+    "advertiser_code": "C000010247",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036382",
+        "url": "https://tvcf.co.kr/play/ai1824-1036382",
+        "brand": "메이플스토리",
+        "campaign": null,
+        "card_title": "메이플스토리메카닉 리마스터 with 오버워치 | 메이플스토리 SELECTION"
+      },
+      {
+        "ad_id": "1036384",
+        "url": "https://tvcf.co.kr/play/ai1846-1036384",
+        "brand": "메이플스토리",
+        "campaign": null,
+        "card_title": "메이플스토리버닝 패키지 X 챌린저스 월드 시즌 5｜메이플스토리 SELECTION"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-14T17:06:02.039712+09:00"
+  },
+  {
+    "ad_id": "1036411",
+    "prefix": "bi1116",
+    "url": "https://tvcf.co.kr/play/bi1116-1036411",
+    "card_title": "한국소방안전원[불NO장생] 안전하게 오~~래 사는 두 가지 비법! | 2026 한국소방안전원 화재예방 캠페인 (40s)",
+    "onair": "12.11",
+    "registered_short": "12.14",
+    "brand": "한국소방안전원",
+    "campaign": null,
+    "registered_date": "2026-12-11",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "한국소방안전원",
+    "advertiser_code": "C000165975",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036400",
+        "url": "https://tvcf.co.kr/play/ai304-1036400",
+        "brand": "한국소방안전원",
+        "campaign": null,
+        "card_title": "한국소방안전원[불NO장생] 십장생이 전하는 장수의 비결 | 2026 한국소방안전원 화재예방 캠페인 (FULL)"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-14T17:06:02.039690+09:00"
+  },
+  {
+    "ad_id": "1036406",
+    "prefix": "ai261",
+    "url": "https://tvcf.co.kr/play/ai261-1036406",
+    "card_title": "유니세프하지원의 특별한 선택 I 유니세프 엑설런스 반지",
+    "onair": "12.11",
+    "registered_short": "12.14",
+    "brand": "유니세프",
+    "campaign": null,
+    "registered_date": "2026-12-11",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "유니세프",
+    "advertiser_code": "C000012207",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-14T17:06:02.039701+09:00"
+  },
+  {
+    "ad_id": "1036402",
+    "prefix": "ai226",
+    "url": "https://tvcf.co.kr/play/ai226-1036402",
+    "card_title": "카누[KANU] 상큼한 오렌지와 부드러운 라떼의 만남, 카누 오렌지 라떼",
+    "onair": "12.11",
+    "registered_short": "12.14",
+    "brand": "카누",
+    "campaign": null,
+    "registered_date": "2026-12-11",
+    "media_type": "디지털(인터넷)",
+    "main_category": "음료/기호식품",
+    "sub_categories": [],
+    "advertiser": "동서식품",
+    "advertiser_code": "C000001179",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-14T17:06:02.039703+09:00"
+  },
+  {
+    "ad_id": "1036391",
+    "prefix": "bi1914",
+    "url": "https://tvcf.co.kr/play/bi1914-1036391",
+    "card_title": "스타벅스코리아MY STAR COFFEE 캠페인 영상 - 매장",
+    "onair": "12.11",
+    "registered_short": "12.14",
+    "brand": "스타벅스코리아",
+    "campaign": null,
+    "registered_date": "2026-12-11",
+    "media_type": "디지털(인터넷)",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "스타벅스코리아",
+    "advertiser_code": "C000036793",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036392",
+        "url": "https://tvcf.co.kr/play/ai1925-1036392",
+        "brand": "스타벅스코리아",
+        "campaign": null,
+        "card_title": "스타벅스코리아MY STAR COFFEE 캠페인 영상 - 스벅차"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-14T17:06:02.039707+09:00"
+  },
+  {
     "ad_id": "1036385",
     "prefix": "bi1857",
     "url": "https://tvcf.co.kr/play/bi1857-1036385",
@@ -74,6 +269,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-13T10:01:22.125333+09:00"
+  },
+  {
+    "ad_id": "1036380",
+    "prefix": "ai2802",
+    "url": "https://tvcf.co.kr/play/ai2802-1036380",
+    "card_title": "SK하이닉스[SAINTA] The Memory of Christmas",
+    "onair": "12.11",
+    "registered_short": "12.14",
+    "brand": "SK하이닉스",
+    "campaign": null,
+    "registered_date": "2026-12-11",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "SK하이닉스 [SK hynix]",
+    "advertiser_code": "C000030337",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-14T17:06:02.039711+09:00"
   },
   {
     "ad_id": "1036361",
@@ -610,6 +824,34 @@
     ],
     "variant_count": 7,
     "collected_at": "2026-12-08T17:04:08.495237+09:00"
+  },
+  {
+    "ad_id": "1036390",
+    "prefix": "ai2903",
+    "url": "https://tvcf.co.kr/play/ai2903-1036390",
+    "card_title": "스타벅스코리아MY STAR COFFEE 캠페인 영상 - 스벅차",
+    "onair": "12.07",
+    "registered_short": "12.14",
+    "brand": "스타벅스코리아",
+    "campaign": null,
+    "registered_date": "2026-12-07",
+    "media_type": "디지털(인터넷)",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "스타벅스코리아",
+    "advertiser_code": "C000036793",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036389",
+        "url": "https://tvcf.co.kr/play/bi1892-1036389",
+        "brand": "스타벅스코리아",
+        "campaign": null,
+        "card_title": "스타벅스코리아MY STAR COFFEE 캠페인 영상 - 매장"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-14T17:06:02.039705+09:00"
   },
   {
     "ad_id": "1036225",
@@ -1499,6 +1741,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-05T10:02:39.854429+09:00"
+  },
+  {
+    "ad_id": "1035837",
+    "prefix": "bi1379",
+    "url": "https://tvcf.co.kr/play/bi1379-1035837",
+    "card_title": "메르세데스 벤츠Welcome Home",
+    "onair": "12.03",
+    "registered_short": "12.14",
+    "brand": "메르세데스 벤츠",
+    "campaign": null,
+    "registered_date": "2026-12-03",
+    "media_type": "공중파",
+    "main_category": "자동차/정유",
+    "sub_categories": [],
+    "advertiser": "메르세데스 벤츠코리아",
+    "advertiser_code": "C000011426",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-14T17:06:02.039704+09:00"
   },
   {
     "ad_id": "1035801",
@@ -3063,6 +3324,69 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-01T10:03:17.441161+09:00"
+  },
+  {
+    "ad_id": "1036376",
+    "prefix": "ai1767",
+    "url": "https://tvcf.co.kr/play/ai1767-1036376",
+    "card_title": "코웨이[Coway Therasol U] 장시간 운전하는 삼촌도, 테라솔 U",
+    "onair": "11.30",
+    "registered_short": "12.14",
+    "brand": "코웨이",
+    "campaign": null,
+    "registered_date": "2026-11-30",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variants": [
+      {
+        "ad_id": "1036375",
+        "url": "https://tvcf.co.kr/play/bi1756-1036375",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이[Coway Therasol U] 웃다가 놀라는 엄마도, 테라솔 U"
+      },
+      {
+        "ad_id": "1036378",
+        "url": "https://tvcf.co.kr/play/ai1789-1036378",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이[Coway Therasol U] 새벽에 자주 깨는 할아버지도, 테라솔 U"
+      },
+      {
+        "ad_id": "1036377",
+        "url": "https://tvcf.co.kr/play/bi1778-1036377",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이[Coway Therasol U] 출산한 언니도, 테라솔 U"
+      },
+      {
+        "ad_id": "1036374",
+        "url": "https://tvcf.co.kr/play/ai1745-1036374",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이[Coway Therasol U] 운동을 좋아하는 아빠도, 테라솔 U"
+      },
+      {
+        "ad_id": "1036379",
+        "url": "https://tvcf.co.kr/play/bi1791-1036379",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이[Coway Therasol U] 제2의 청춘 할머니도, 테라솔 U"
+      },
+      {
+        "ad_id": "1036373",
+        "url": "https://tvcf.co.kr/play/bi1734-1036373",
+        "brand": "코웨이",
+        "campaign": null,
+        "card_title": "코웨이[Coway Therasol U] 자기관리 하는 이모도, 테라솔 U"
+      }
+    ],
+    "variant_count": 7,
+    "collected_at": "2026-12-14T17:06:02.039713+09:00"
   },
   {
     "ad_id": "1035909",

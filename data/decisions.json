@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T17:03:21.895392+09:00",
+  "updated_at": "2026-12-14T17:06:02.094306+09:00",
   "count": 320,
-  "x_count": 1221,
+  "x_count": 1229,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9442,6 +9442,54 @@
       "advertiser": "롯데리아",
       "status": "x",
       "updated_at": "2026-12-11T17:03:21.890757+09:00",
+      "auto": true
+    },
+    "1036411": {
+      "advertiser": "한국소방안전원",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.080893+09:00",
+      "auto": true
+    },
+    "1036412": {
+      "advertiser": "Rays Network Limited",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.082279+09:00",
+      "auto": true
+    },
+    "1036407": {
+      "advertiser": "세방전지",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.083673+09:00",
+      "auto": true
+    },
+    "1036410": {
+      "advertiser": "SBS",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.085124+09:00",
+      "auto": true
+    },
+    "1036406": {
+      "advertiser": "유니세프",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.086545+09:00",
+      "auto": true
+    },
+    "1036390": {
+      "advertiser": "스타벅스코리아",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.087953+09:00",
+      "auto": true
+    },
+    "1036391": {
+      "advertiser": "스타벅스코리아",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.089351+09:00",
+      "auto": true
+    },
+    "1036380": {
+      "advertiser": "SK하이닉스 [SK hynix]",
+      "status": "x",
+      "updated_at": "2026-12-14T17:06:02.090744+09:00",
       "auto": true
     }
   }
