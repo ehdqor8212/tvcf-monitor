@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T17:06:02.094306+09:00",
+  "updated_at": "2026-12-15T10:05:00.076145+09:00",
   "count": 320,
-  "x_count": 1229,
+  "x_count": 1237,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9490,6 +9490,54 @@
       "advertiser": "SK하이닉스 [SK hynix]",
       "status": "x",
       "updated_at": "2026-12-14T17:06:02.090744+09:00",
+      "auto": true
+    },
+    "1036433": {
+      "advertiser": "오늘의집",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.061561+09:00",
+      "auto": true
+    },
+    "1036438": {
+      "advertiser": "한국릴리",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.063165+09:00",
+      "auto": true
+    },
+    "1036442": {
+      "advertiser": "에이앤픽",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.064760+09:00",
+      "auto": true
+    },
+    "1036443": {
+      "advertiser": "천안시",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.066329+09:00",
+      "auto": true
+    },
+    "1036416": {
+      "advertiser": "배터와이",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.067914+09:00",
+      "auto": true
+    },
+    "1036430": {
+      "advertiser": "유니세프",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.069492+09:00",
+      "auto": true
+    },
+    "1036431": {
+      "advertiser": "위비스",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.071053+09:00",
+      "auto": true
+    },
+    "1036400": {
+      "advertiser": "한국소방안전원",
+      "status": "x",
+      "updated_at": "2026-12-15T10:05:00.072627+09:00",
       "auto": true
     }
   }
