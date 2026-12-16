@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T10:04:37.052740+09:00",
-  "count": 321,
-  "x_count": 1243,
+  "updated_at": "2026-12-16T17:06:48.652245+09:00",
+  "count": 324,
+  "x_count": 1253,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2168,6 +2168,27 @@
       "status": "maybe",
       "matched_name": "에프알엘코리아(FRL코리아)",
       "updated_at": "2026-12-16T10:04:37.044428+09:00",
+      "auto": true
+    },
+    "하이마트": {
+      "display_name": "하이마트",
+      "status": "maybe",
+      "matched_name": "이마트",
+      "updated_at": "2026-12-16T17:06:48.631903+09:00",
+      "auto": true
+    },
+    "모두투어": {
+      "display_name": "모두투어",
+      "status": "o",
+      "matched_name": "모두투어",
+      "updated_at": "2026-12-16T17:06:48.639642+09:00",
+      "auto": true
+    },
+    "네파": {
+      "display_name": "네파",
+      "status": "o",
+      "matched_name": "네파",
+      "updated_at": "2026-12-16T17:06:48.639779+09:00",
       "auto": true
     }
   },
@@ -9581,6 +9602,66 @@
       "advertiser": "KT - 케이티",
       "status": "x",
       "updated_at": "2026-12-16T10:04:37.048975+09:00",
+      "auto": true
+    },
+    "1036596": {
+      "advertiser": "미미월드",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.628487+09:00",
+      "auto": true
+    },
+    "1036597": {
+      "advertiser": "영실업",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.630374+09:00",
+      "auto": true
+    },
+    "1036585": {
+      "advertiser": "NH농협캐피탈",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.633767+09:00",
+      "auto": true
+    },
+    "1036584": {
+      "advertiser": "옥시레킷벤키저",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.635641+09:00",
+      "auto": true
+    },
+    "1036580": {
+      "advertiser": "데일리샷",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.637509+09:00",
+      "auto": true
+    },
+    "1036573": {
+      "advertiser": "신일전자",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.639380+09:00",
+      "auto": true
+    },
+    "1036577": {
+      "advertiser": "오뚜기SF",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.641642+09:00",
+      "auto": true
+    },
+    "1036563": {
+      "advertiser": "롯데리아",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.643526+09:00",
+      "auto": true
+    },
+    "1036562": {
+      "advertiser": "PUBG",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.645398+09:00",
+      "auto": true
+    },
+    "1036561": {
+      "advertiser": "공익광고협의회",
+      "status": "x",
+      "updated_at": "2026-12-16T17:06:48.647270+09:00",
       "auto": true
     }
   }
