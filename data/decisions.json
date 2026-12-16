@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T17:02:35.807797+09:00",
-  "count": 320,
-  "x_count": 1239,
+  "updated_at": "2026-12-16T10:04:37.052740+09:00",
+  "count": 321,
+  "x_count": 1243,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2161,6 +2161,13 @@
       "status": "o",
       "matched_name": "하나투어",
       "updated_at": "2026-12-11T17:03:21.888877+09:00",
+      "auto": true
+    },
+    "frl": {
+      "display_name": "FRL",
+      "status": "maybe",
+      "matched_name": "에프알엘코리아(FRL코리아)",
+      "updated_at": "2026-12-16T10:04:37.044428+09:00",
       "auto": true
     }
   },
@@ -9550,6 +9557,30 @@
       "advertiser": "넷플릭스서비시스코리아",
       "status": "x",
       "updated_at": "2026-12-15T17:02:35.803581+09:00",
+      "auto": true
+    },
+    "1036556": {
+      "advertiser": "SBS",
+      "status": "x",
+      "updated_at": "2026-12-16T10:04:37.043253+09:00",
+      "auto": true
+    },
+    "1036555": {
+      "advertiser": "경기도교육청",
+      "status": "x",
+      "updated_at": "2026-12-16T10:04:37.045937+09:00",
+      "auto": true
+    },
+    "1036518": {
+      "advertiser": "JCB카드",
+      "status": "x",
+      "updated_at": "2026-12-16T10:04:37.047450+09:00",
+      "auto": true
+    },
+    "1036541": {
+      "advertiser": "KT - 케이티",
+      "status": "x",
+      "updated_at": "2026-12-16T10:04:37.048975+09:00",
       "auto": true
     }
   }
