@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T10:03:25.551274+09:00",
+  "updated_at": "2026-12-17T17:05:52.499966+09:00",
   "count": 324,
-  "x_count": 1256,
+  "x_count": 1259,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9680,6 +9680,24 @@
       "advertiser": "신협중앙회",
       "status": "x",
       "updated_at": "2026-12-17T10:03:25.545009+09:00",
+      "auto": true
+    },
+    "1036702": {
+      "advertiser": "원택",
+      "status": "x",
+      "updated_at": "2026-12-17T17:05:52.488484+09:00",
+      "auto": true
+    },
+    "1036626": {
+      "advertiser": "좋은느낌",
+      "status": "x",
+      "updated_at": "2026-12-17T17:05:52.491157+09:00",
+      "auto": true
+    },
+    "1036629": {
+      "advertiser": "카카오뱅크",
+      "status": "x",
+      "updated_at": "2026-12-17T17:05:52.493818+09:00",
       "auto": true
     }
   }
