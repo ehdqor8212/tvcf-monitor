@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T17:06:48.652245+09:00",
+  "updated_at": "2026-12-17T10:03:25.551274+09:00",
   "count": 324,
-  "x_count": 1253,
+  "x_count": 1256,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9662,6 +9662,24 @@
       "advertiser": "공익광고협의회",
       "status": "x",
       "updated_at": "2026-12-16T17:06:48.647270+09:00",
+      "auto": true
+    },
+    "1036674": {
+      "advertiser": "부산광역시",
+      "status": "x",
+      "updated_at": "2026-12-17T10:03:25.539579+09:00",
+      "auto": true
+    },
+    "1036662": {
+      "advertiser": "공익광고협의회",
+      "status": "x",
+      "updated_at": "2026-12-17T10:03:25.542295+09:00",
+      "auto": true
+    },
+    "1036635": {
+      "advertiser": "신협중앙회",
+      "status": "x",
+      "updated_at": "2026-12-17T10:03:25.545009+09:00",
       "auto": true
     }
   }
