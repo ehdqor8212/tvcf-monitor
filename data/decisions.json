@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:05:52.499966+09:00",
+  "updated_at": "2026-12-18T10:04:28.799483+09:00",
   "count": 324,
-  "x_count": 1259,
+  "x_count": 1261,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9698,6 +9698,18 @@
       "advertiser": "카카오뱅크",
       "status": "x",
       "updated_at": "2026-12-17T17:05:52.493818+09:00",
+      "auto": true
+    },
+    "1036741": {
+      "advertiser": "롯데건설",
+      "status": "x",
+      "updated_at": "2026-12-18T10:04:28.790344+09:00",
+      "auto": true
+    },
+    "1036739": {
+      "advertiser": "CJ문화재단",
+      "status": "x",
+      "updated_at": "2026-12-18T10:04:28.793111+09:00",
       "auto": true
     }
   }

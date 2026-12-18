@@ -1,5 +1,141 @@
 [
   {
+    "ad_id": "1036750",
+    "prefix": "ai2503",
+    "url": "https://tvcf.co.kr/play/ai2503-1036750",
+    "card_title": "메이플스토리NEW 버닝 패키지 X 챌린저스 월드 시즌5 UPDATE｜메이플스토리 SELECTION",
+    "onair": "12.17",
+    "registered_short": "12.18",
+    "brand": "메이플스토리",
+    "campaign": null,
+    "registered_date": "2026-12-17",
+    "media_type": "디지털 범퍼",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "넥슨",
+    "advertiser_code": "C000010247",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036748",
+        "url": "https://tvcf.co.kr/play/ai1481-1036748",
+        "brand": "메이플스토리",
+        "campaign": null,
+        "card_title": "메이플스토리SELECTION SHOWCASE 하이라이트 | 메이플스토리 SELECTION"
+      },
+      {
+        "ad_id": "1036751",
+        "url": "https://tvcf.co.kr/play/bi1514-1036751",
+        "brand": "메이플스토리",
+        "campaign": null,
+        "card_title": "메이플스토리SELECTION SHOWCASE 하이라이트 | 메이플스토리 SELECTION"
+      },
+      {
+        "ad_id": "1036749",
+        "url": "https://tvcf.co.kr/play/bi1492-1036749",
+        "brand": "메이플스토리",
+        "campaign": null,
+        "card_title": "메이플스토리메카닉 리마스터 with 오버워치 | 메이플스토리 SELECTION"
+      }
+    ],
+    "variant_count": 4,
+    "collected_at": "2026-12-18T10:04:28.722040+09:00"
+  },
+  {
+    "ad_id": "1036747",
+    "prefix": "bi1479",
+    "url": "https://tvcf.co.kr/play/bi1479-1036747",
+    "card_title": "차오차이마라도 차오차이로 집에서! - 마라 (6초)",
+    "onair": "12.17",
+    "registered_short": "12.18",
+    "brand": "차오차이",
+    "campaign": null,
+    "registered_date": "2026-12-17",
+    "media_type": "디지털 범퍼",
+    "main_category": "식품/제과",
+    "sub_categories": [],
+    "advertiser": "샘표식품",
+    "advertiser_code": "C000001277",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036743",
+        "url": "https://tvcf.co.kr/play/bi1435-1036743",
+        "brand": "차오차이",
+        "campaign": null,
+        "card_title": "차오차이마라도 차오차이로 집에서! - 마라 (6초)"
+      },
+      {
+        "ad_id": "1036746",
+        "url": "https://tvcf.co.kr/play/ai1468-1036746",
+        "brand": "차오차이",
+        "campaign": null,
+        "card_title": "차오차이짬뽕도 차오차이로 집에서! - 마라 (6초)"
+      },
+      {
+        "ad_id": "1036745",
+        "url": "https://tvcf.co.kr/play/bi1457-1036745",
+        "brand": "차오차이",
+        "campaign": null,
+        "card_title": "차오차이짬뽕도 차오차이로 집에서! - 짬뽕 (6초)"
+      },
+      {
+        "ad_id": "1036744",
+        "url": "https://tvcf.co.kr/play/ai1446-1036744",
+        "brand": "차오차이",
+        "campaign": null,
+        "card_title": "차오차이짬뽕도 차오차이로 집에서! - 짬뽕 (6초)"
+      },
+      {
+        "ad_id": "1036742",
+        "url": "https://tvcf.co.kr/play/ai1424-1036742",
+        "brand": "차오차이",
+        "campaign": null,
+        "card_title": "차오차이짬뽕도 차오차이로 집에서! - 짬뽕 (6초)"
+      }
+    ],
+    "variant_count": 6,
+    "collected_at": "2026-12-18T10:04:28.722049+09:00"
+  },
+  {
+    "ad_id": "1036741",
+    "prefix": "bi1413",
+    "url": "https://tvcf.co.kr/play/bi1413-1036741",
+    "card_title": "롯데캐슬[구조를 위한 구조] 안전에 안전을 더한 화재 안전 설계 프로젝트",
+    "onair": "12.17",
+    "registered_short": "12.18",
+    "brand": "롯데캐슬",
+    "campaign": null,
+    "registered_date": "2026-12-17",
+    "media_type": "디지털(인터넷)",
+    "main_category": "아파트/건설",
+    "sub_categories": [],
+    "advertiser": "롯데건설",
+    "advertiser_code": "C000006147",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-18T10:04:28.722052+09:00"
+  },
+  {
+    "ad_id": "1036737",
+    "prefix": "bi1378",
+    "url": "https://tvcf.co.kr/play/bi1378-1036737",
+    "card_title": "삼성 SSDSamsung P7 Wanderer Portable SSD",
+    "onair": "12.17",
+    "registered_short": "12.17",
+    "brand": "삼성 SSD",
+    "campaign": null,
+    "registered_date": "2026-12-17",
+    "media_type": "디지털(인터넷)",
+    "main_category": "전기전자",
+    "sub_categories": [],
+    "advertiser": "삼성전자",
+    "advertiser_code": "C000001257",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-18T10:04:28.722057+09:00"
+  },
+  {
     "ad_id": "1036717",
     "prefix": "bi1176",
     "url": "https://tvcf.co.kr/play/bi1176-1036717",
@@ -45,6 +181,34 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-17T17:05:52.424689+09:00"
+  },
+  {
+    "ad_id": "1036739",
+    "prefix": "bi1391",
+    "url": "https://tvcf.co.kr/play/bi1391-1036739",
+    "card_title": "CJ문화재단JAZZ WEEK SM 재즈 트리오",
+    "onair": "12.16",
+    "registered_short": "12.18",
+    "brand": "CJ문화재단",
+    "campaign": null,
+    "registered_date": "2026-12-16",
+    "media_type": "디지털(인터넷)",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": "CJ문화재단",
+    "advertiser_code": "C000061671",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036738",
+        "url": "https://tvcf.co.kr/play/ai1389-1036738",
+        "brand": "CJ문화재단",
+        "campaign": null,
+        "card_title": "CJ문화재단JAZZ WEEK 선우정아"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-18T10:04:28.722054+09:00"
   },
   {
     "ad_id": "1036711",
@@ -13172,6 +13336,25 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-08T10:03:22.772722+09:00"
+  },
+  {
+    "ad_id": "1036735",
+    "prefix": "bi1356",
+    "url": "https://tvcf.co.kr/play/bi1356-1036735",
+    "card_title": "CJ대한통운이런 운송 고민, 누가 더 잘 알아줄까? | 화물은 더 운반",
+    "onair": "10.11",
+    "registered_short": "12.17",
+    "brand": "CJ대한통운",
+    "campaign": null,
+    "registered_date": "2026-10-11",
+    "media_type": "디지털(인터넷)",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "CJ대한통운",
+    "advertiser_code": "C000163069",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-18T10:04:28.722059+09:00"
   },
   {
     "ad_id": "1033246",
