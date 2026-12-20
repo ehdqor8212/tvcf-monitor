@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T17:01:58.404934+09:00",
+  "updated_at": "2026-12-20T17:02:41.516052+09:00",
   "count": 324,
-  "x_count": 1262,
+  "x_count": 1264,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9716,6 +9716,18 @@
       "advertiser": "공익광고협의회",
       "status": "x",
       "updated_at": "2026-12-18T17:01:58.400386+09:00",
+      "auto": true
+    },
+    "1036446": {
+      "advertiser": "이천시",
+      "status": "x",
+      "updated_at": "2026-12-20T17:02:41.510631+09:00",
+      "auto": true
+    },
+    "1036782": {
+      "advertiser": "IBK기업은행",
+      "status": "x",
+      "updated_at": "2026-12-20T17:02:41.512336+09:00",
       "auto": true
     }
   }

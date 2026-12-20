@@ -1,6 +1,91 @@
 {
-  "run_at": "2026-12-20T10:00:52.058897+09:00",
-  "new_ads": [],
-  "count": 0,
-  "count_total_before_dedup": 0
+  "run_at": "2026-12-20T17:02:41.458205+09:00",
+  "count": 3,
+  "count_total_before_dedup": 7,
+  "new_ads": [
+    {
+      "ad_id": "1036446",
+      "prefix": "ai1465",
+      "url": "https://tvcf.co.kr/play/ai1465-1036446",
+      "card_title": "임금님표 이천쌀행복한 순간엔 언제나 임금님표 이천쌀",
+      "onair": "12.14",
+      "registered_short": "12.20",
+      "brand": "임금님표 이천쌀",
+      "campaign": null,
+      "registered_date": "2026-12-14",
+      "media_type": "공중파",
+      "main_category": "식품/제과",
+      "sub_categories": [],
+      "advertiser": "이천시",
+      "advertiser_code": "C000010405",
+      "advertiser_fallback": false,
+      "variant_count": 1
+    },
+    {
+      "ad_id": "1036789",
+      "prefix": "bi1896",
+      "url": "https://tvcf.co.kr/play/bi1896-1036789",
+      "card_title": "싼타페The new SANTA FE │ 열리는 순간까지, 유용한가",
+      "onair": "12.18",
+      "registered_short": "12.20",
+      "brand": "싼타페",
+      "campaign": null,
+      "registered_date": "2026-12-18",
+      "media_type": "공중파",
+      "main_category": "자동차/정유",
+      "sub_categories": [],
+      "advertiser": "현대자동차",
+      "advertiser_code": "C000001480",
+      "advertiser_fallback": false,
+      "variants": [
+        {
+          "ad_id": "1036783",
+          "url": "https://tvcf.co.kr/play/bi1839-1036783",
+          "brand": "싼타페",
+          "campaign": null,
+          "card_title": "싼타페The new SANTA FE │ 막다른 길에서도, 유용한가"
+        },
+        {
+          "ad_id": "1036784",
+          "url": "https://tvcf.co.kr/play/ai1841-1036784",
+          "brand": "싼타페",
+          "campaign": null,
+          "card_title": "싼타페The new SANTA FE │ 멈춰 있는 시간도, 유용한가"
+        },
+        {
+          "ad_id": "1036785",
+          "url": "https://tvcf.co.kr/play/bi1852-1036785",
+          "brand": "싼타페",
+          "campaign": null,
+          "card_title": "싼타페The new SANTA FE │ 멀리 있어도, 유용한가"
+        },
+        {
+          "ad_id": "1036786",
+          "url": "https://tvcf.co.kr/play/ai1863-1036786",
+          "brand": "싼타페",
+          "campaign": null,
+          "card_title": "싼타페The new SANTA FE │ 유용함으로 일상을 새롭게 (60s)"
+        }
+      ],
+      "variant_count": 5
+    },
+    {
+      "ad_id": "1036782",
+      "prefix": "ai1828",
+      "url": "https://tvcf.co.kr/play/ai1828-1036782",
+      "card_title": "IBK기업은행I'll be there, IBK (Full)",
+      "onair": "12.18",
+      "registered_short": "12.20",
+      "brand": "IBK기업은행",
+      "campaign": null,
+      "registered_date": "2026-12-18",
+      "media_type": "공중파",
+      "main_category": "금융/보험",
+      "sub_categories": [],
+      "advertiser": "IBK기업은행",
+      "advertiser_code": "C000016651",
+      "advertiser_fallback": false,
+      "variant_count": 1
+    }
+  ]
 }
