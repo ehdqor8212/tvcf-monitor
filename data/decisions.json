@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T17:02:41.516052+09:00",
+  "updated_at": "2026-12-21T10:01:36.497899+09:00",
   "count": 324,
-  "x_count": 1264,
+  "x_count": 1265,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9728,6 +9728,12 @@
       "advertiser": "IBK기업은행",
       "status": "x",
       "updated_at": "2026-12-20T17:02:41.512336+09:00",
+      "auto": true
+    },
+    "1036807": {
+      "advertiser": "블랙큐브",
+      "status": "x",
+      "updated_at": "2026-12-21T10:01:36.493193+09:00",
       "auto": true
     }
   }
