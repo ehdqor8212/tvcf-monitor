@@ -114,6 +114,25 @@
     "collected_at": "2026-12-21T10:01:36.440203+09:00"
   },
   {
+    "ad_id": "1036780",
+    "prefix": "ai2806",
+    "url": "https://tvcf.co.kr/play/ai2806-1036780",
+    "card_title": "HD현대중공업올해 산타 근황 (30s)",
+    "onair": "12.19",
+    "registered_short": "12.23",
+    "brand": "HD현대중공업",
+    "campaign": null,
+    "registered_date": "2026-12-19",
+    "media_type": "디지털(인터넷)",
+    "main_category": "관공서/단체/공익/기업PR",
+    "sub_categories": [],
+    "advertiser": "HD현대중공업",
+    "advertiser_code": "C000169399",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-23T10:04:04.792033+09:00"
+  },
+  {
     "ad_id": "1036931",
     "prefix": "bi1314",
     "url": "https://tvcf.co.kr/play/bi1314-1036931",
@@ -256,6 +275,34 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-20T17:02:41.459022+09:00"
+  },
+  {
+    "ad_id": "1036778",
+    "prefix": "ai1784",
+    "url": "https://tvcf.co.kr/play/ai1784-1036778",
+    "card_title": "코오롱스포츠KOLON SPORT - BELAY-ON DOWN JACKET",
+    "onair": "12.18",
+    "registered_short": "12.23",
+    "brand": "코오롱스포츠",
+    "campaign": null,
+    "registered_date": "2026-12-18",
+    "media_type": "디지털(인터넷)",
+    "main_category": "패션/스포츠",
+    "sub_categories": [],
+    "advertiser": "코오롱스포츠",
+    "advertiser_code": "C000010468",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036779",
+        "url": "https://tvcf.co.kr/play/bi1795-1036779",
+        "brand": "코오롱스포츠",
+        "campaign": null,
+        "card_title": "코오롱스포츠KOLON SPORT - AEROLITE S1.5 DYNA"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-23T10:04:04.792032+09:00"
   },
   {
     "ad_id": "1036774",
@@ -58930,6 +58977,62 @@
     "collected_at": "2026-07-01T10:03:37.916096+09:00"
   },
   {
+    "ad_id": "1036806",
+    "prefix": "ai265",
+    "url": "https://tvcf.co.kr/play/ai265-1036806",
+    "card_title": "코오롱스포츠KOLON SPORT_26SS_JOY&CONNECTION (FULL)",
+    "onair": "02.15",
+    "registered_short": "12.23",
+    "brand": "코오롱스포츠",
+    "campaign": null,
+    "registered_date": "2026-02-15",
+    "media_type": "케이블",
+    "main_category": "패션/스포츠",
+    "sub_categories": [],
+    "advertiser": "코오롱스포츠",
+    "advertiser_code": "C000010468",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036802",
+        "url": "https://tvcf.co.kr/play/ai221-1036802",
+        "brand": "코오롱스포츠",
+        "campaign": null,
+        "card_title": "코오롱스포츠KOLON SPORT_26SS_JOY&CONNECTION (Shorts2)"
+      },
+      {
+        "ad_id": "1036803",
+        "url": "https://tvcf.co.kr/play/bi232-1036803",
+        "brand": "코오롱스포츠",
+        "campaign": null,
+        "card_title": "코오롱스포츠KOLON SPORT_26SS_JOY&CONNECTION (SHORTS3)"
+      },
+      {
+        "ad_id": "1036804",
+        "url": "https://tvcf.co.kr/play/ai243-1036804",
+        "brand": "코오롱스포츠",
+        "campaign": null,
+        "card_title": "코오롱스포츠KOLON SPORT_26SS_JOY&CONNECTION (Shorts4)"
+      },
+      {
+        "ad_id": "1036805",
+        "url": "https://tvcf.co.kr/play/bi254-1036805",
+        "brand": "코오롱스포츠",
+        "campaign": null,
+        "card_title": "코오롱스포츠KOLON SPORT_26SS_JOY&CONNECTION (Shorts5)"
+      },
+      {
+        "ad_id": "1036801",
+        "url": "https://tvcf.co.kr/play/bi219-1036801",
+        "brand": "코오롱스포츠",
+        "campaign": null,
+        "card_title": "코오롱스포츠KOLON SPORT_26SS_JOY&CONNECTION (Shorts1)"
+      }
+    ],
+    "variant_count": 6,
+    "collected_at": "2026-12-23T10:04:04.792028+09:00"
+  },
+  {
     "ad_id": "1032876",
     "prefix": "ai1763",
     "url": "https://tvcf.co.kr/play/ai1763-1032876",
@@ -61168,6 +61271,25 @@
     "collected_at": "2026-06-23T10:02:07.362039+09:00"
   },
   {
+    "ad_id": "1036791",
+    "prefix": "bi1918",
+    "url": "https://tvcf.co.kr/play/bi1918-1036791",
+    "card_title": "Bank MandiriMandiri Always with You (박서준, 김유정)",
+    "onair": "2025.04.01",
+    "registered_short": "12.23",
+    "brand": "Bank Mandiri",
+    "campaign": null,
+    "registered_date": "2025-04-01",
+    "media_type": "바이럴",
+    "main_category": "패션/스포츠",
+    "sub_categories": [],
+    "advertiser": "BANK MANDIRI",
+    "advertiser_code": "C000028433",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-23T10:04:04.792035+09:00"
+  },
+  {
     "ad_id": "1023549",
     "prefix": "bi1499",
     "url": "https://tvcf.co.kr/play/bi1499-1023549",
@@ -61339,6 +61461,34 @@
     "collected_at": "2026-06-01T17:04:58.177265+09:00"
   },
   {
+    "ad_id": "1036794",
+    "prefix": "ai1942",
+    "url": "https://tvcf.co.kr/play/ai1942-1036794",
+    "card_title": "코오롱스포츠 안타티카KOLON SPORT - ANTARCTICA EXPEDITION",
+    "onair": "2024.11.30",
+    "registered_short": "12.23",
+    "brand": "코오롱스포츠 안타티카",
+    "campaign": null,
+    "registered_date": "2024-11-30",
+    "media_type": "바이럴",
+    "main_category": "패션/스포츠",
+    "sub_categories": [],
+    "advertiser": "코오롱스포츠",
+    "advertiser_code": "C000010468",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036793",
+        "url": "https://tvcf.co.kr/play/bi1931-1036793",
+        "brand": "코오롱스포츠 안타티카",
+        "campaign": null,
+        "card_title": "코오롱스포츠 안타티카KOLON SPORT - ANTARCTICA EXPEDITION"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-23T10:04:04.792030+09:00"
+  },
+  {
     "ad_id": "1023110",
     "prefix": "ai2102",
     "url": "https://tvcf.co.kr/play/ai2102-1023110",
@@ -61394,6 +61544,34 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-07-17T10:04:25.235105+09:00"
+  },
+  {
+    "ad_id": "1036797",
+    "prefix": "bi1975",
+    "url": "https://tvcf.co.kr/play/bi1975-1036797",
+    "card_title": "코오롱스포츠한계 없는 모험, 고어텍스와 함께 WINDCHASER | KOLON SPORT | 24FW",
+    "onair": "2024.09.23",
+    "registered_short": "12.23",
+    "brand": "코오롱스포츠",
+    "campaign": null,
+    "registered_date": "2024-09-23",
+    "media_type": "바이럴",
+    "main_category": "패션/스포츠",
+    "sub_categories": [],
+    "advertiser": "코오롱스포츠",
+    "advertiser_code": "C000010468",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036795",
+        "url": "https://tvcf.co.kr/play/bi1953-1036795",
+        "brand": "코오롱스포츠",
+        "campaign": null,
+        "card_title": "코오롱스포츠한계 없는 모험, 고어텍스와 함께 MOVE2 | KOLON SPORT | 24FW"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-23T10:04:04.792022+09:00"
   },
   {
     "ad_id": "1026168",

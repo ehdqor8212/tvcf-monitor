@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T17:03:28.953846+09:00",
+  "updated_at": "2026-12-23T10:04:04.844585+09:00",
   "count": 325,
-  "x_count": 1271,
+  "x_count": 1273,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9777,6 +9777,18 @@
       "advertiser": "디즈니 플러스 코리아",
       "status": "x",
       "updated_at": "2026-12-22T17:03:28.946265+09:00",
+      "auto": true
+    },
+    "1036780": {
+      "advertiser": "HD현대중공업",
+      "status": "x",
+      "updated_at": "2026-12-23T10:04:04.839755+09:00",
+      "auto": true
+    },
+    "1036791": {
+      "advertiser": "BANK MANDIRI",
+      "status": "x",
+      "updated_at": "2026-12-23T10:04:04.841084+09:00",
       "auto": true
     }
   }
