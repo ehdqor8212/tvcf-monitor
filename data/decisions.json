@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T17:04:06.484101+09:00",
-  "count": 325,
-  "x_count": 1278,
+  "updated_at": "2026-12-24T10:02:42.894139+09:00",
+  "count": 326,
+  "x_count": 1281,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2196,6 +2196,13 @@
       "status": "maybe",
       "matched_name": "네이버",
       "updated_at": "2026-12-22T17:03:28.947726+09:00",
+      "auto": true
+    },
+    "반다이남코엔터테인먼트": {
+      "display_name": "반다이남코 엔터테인먼트",
+      "status": "maybe",
+      "matched_name": "반다이남코엔터테인먼트코리아",
+      "updated_at": "2026-12-24T10:02:42.881902+09:00",
       "auto": true
     }
   },
@@ -9819,6 +9826,24 @@
       "advertiser": "아이솔라에너지",
       "status": "x",
       "updated_at": "2026-12-23T17:04:06.480372+09:00",
+      "auto": true
+    },
+    "1037154": {
+      "advertiser": "대한민국정부",
+      "status": "x",
+      "updated_at": "2026-12-24T10:02:42.884153+09:00",
+      "auto": true
+    },
+    "1036921": {
+      "advertiser": "CJ문화재단",
+      "status": "x",
+      "updated_at": "2026-12-24T10:02:42.886363+09:00",
+      "auto": true
+    },
+    "1037132": {
+      "advertiser": "Sh수협은행",
+      "status": "x",
+      "updated_at": "2026-12-24T10:02:42.888501+09:00",
       "auto": true
     }
   }
