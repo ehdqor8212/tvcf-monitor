@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T10:02:42.894139+09:00",
+  "updated_at": "2026-12-24T17:04:05.775184+09:00",
   "count": 326,
-  "x_count": 1281,
+  "x_count": 1290,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9844,6 +9844,60 @@
       "advertiser": "Sh수협은행",
       "status": "x",
       "updated_at": "2026-12-24T10:02:42.888501+09:00",
+      "auto": true
+    },
+    "1036956": {
+      "advertiser": "오늘수거",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.747528+09:00",
+      "auto": true
+    },
+    "1037230": {
+      "advertiser": "파나소닉",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.750166+09:00",
+      "auto": true
+    },
+    "1037228": {
+      "advertiser": "멀츠코리아",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.752800+09:00",
+      "auto": true
+    },
+    "1036945": {
+      "advertiser": "코덤",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.755423+09:00",
+      "auto": true
+    },
+    "1037205": {
+      "advertiser": "국가보훈부",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.758038+09:00",
+      "auto": true
+    },
+    "1037208": {
+      "advertiser": "NH농협캐피탈",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.760660+09:00",
+      "auto": true
+    },
+    "1036942": {
+      "advertiser": "Hyundai ",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.763273+09:00",
+      "auto": true
+    },
+    "1036941": {
+      "advertiser": "카카오뱅크",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.765892+09:00",
+      "auto": true
+    },
+    "1036936": {
+      "advertiser": "농협상호금융",
+      "status": "x",
+      "updated_at": "2026-12-24T17:04:05.768513+09:00",
       "auto": true
     }
   }
