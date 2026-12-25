@@ -209,6 +209,25 @@
     "collected_at": "2026-12-23T17:04:06.424435+09:00"
   },
   {
+    "ad_id": "1036968",
+    "prefix": "ai1685",
+    "url": "https://tvcf.co.kr/play/ai1685-1036968",
+    "card_title": "SSG닷컴나는 여기서 이런 딸기 선택을 해버려",
+    "onair": "12.22",
+    "registered_short": "12.24",
+    "brand": "SSG닷컴",
+    "campaign": null,
+    "registered_date": "2026-12-22",
+    "media_type": "디지털(인터넷)",
+    "main_category": "서비스/유통/레저",
+    "sub_categories": [],
+    "advertiser": "에스에스지닷컴",
+    "advertiser_code": "C000015559",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-25T10:03:53.030682+09:00"
+  },
+  {
     "ad_id": "1036956",
     "prefix": "ai1562",
     "url": "https://tvcf.co.kr/play/ai1562-1036956",
@@ -226,6 +245,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-24T17:04:05.681039+09:00"
+  },
+  {
+    "ad_id": "1036959",
+    "prefix": "bi1595",
+    "url": "https://tvcf.co.kr/play/bi1595-1036959",
+    "card_title": "매일유업10년 만에 도착한 어르신들의 답장 [매일유업 그랜드 레터]",
+    "onair": "12.21",
+    "registered_short": "12.24",
+    "brand": "매일유업",
+    "campaign": null,
+    "registered_date": "2026-12-21",
+    "media_type": "디지털(인터넷)",
+    "main_category": "음료/기호식품",
+    "sub_categories": [],
+    "advertiser": "매일유업 | Maeil",
+    "advertiser_code": "4345888",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-25T10:03:53.030713+09:00"
   },
   {
     "ad_id": "1036942",
@@ -805,6 +843,53 @@
     "collected_at": "2026-12-22T17:03:28.882158+09:00"
   },
   {
+    "ad_id": "1036961",
+    "prefix": "bi1617",
+    "url": "https://tvcf.co.kr/play/bi1617-1036961",
+    "card_title": "현대자동차The new SANTA FE │ 유용함으로 일상을 새롭게 (Full)",
+    "onair": "12.17",
+    "registered_short": "12.24",
+    "brand": "현대자동차",
+    "campaign": null,
+    "registered_date": "2026-12-17",
+    "media_type": "디지털(인터넷)",
+    "main_category": "",
+    "sub_categories": [],
+    "advertiser": "현대자동차",
+    "advertiser_code": "C000001480",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-25T10:03:53.030708+09:00"
+  },
+  {
+    "ad_id": "1036960",
+    "prefix": "ai2606",
+    "url": "https://tvcf.co.kr/play/ai2606-1036960",
+    "card_title": "카카오뱅크애플페이, 카카오뱅크에 도착",
+    "onair": "12.17",
+    "registered_short": "12.24",
+    "brand": "카카오뱅크",
+    "campaign": null,
+    "registered_date": "2026-12-17",
+    "media_type": "디지털(인터넷)",
+    "main_category": "금융/보험",
+    "sub_categories": [],
+    "advertiser": "카카오뱅크",
+    "advertiser_code": "C000161679",
+    "advertiser_fallback": false,
+    "variants": [
+      {
+        "ad_id": "1036958",
+        "url": "https://tvcf.co.kr/play/ai1584-1036958",
+        "brand": "카카오뱅크",
+        "campaign": null,
+        "card_title": "카카오뱅크더 잘 쓰는 사람들"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-25T10:03:53.030711+09:00"
+  },
+  {
     "ad_id": "1036945",
     "prefix": "bi1459",
     "url": "https://tvcf.co.kr/play/bi1459-1036945",
@@ -1043,6 +1128,76 @@
     ],
     "variant_count": 2,
     "collected_at": "2026-12-17T17:05:52.424689+09:00"
+  },
+  {
+    "ad_id": "1036966",
+    "prefix": "ai1663",
+    "url": "https://tvcf.co.kr/play/ai1663-1036966",
+    "card_title": "SK텔레콤요즘 AI [회식 마무리 구원투수로] 쓰기",
+    "onair": "12.16",
+    "registered_short": "12.24",
+    "brand": "SK텔레콤",
+    "campaign": null,
+    "registered_date": "2026-12-16",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variants": [
+      {
+        "ad_id": "1036967",
+        "url": "https://tvcf.co.kr/play/bi1674-1036967",
+        "brand": "SK텔레콤",
+        "campaign": null,
+        "card_title": "SK텔레콤요즘 AI [받을 건 받아야 할 때] 쓰기"
+      }
+    ],
+    "variant_count": 2,
+    "collected_at": "2026-12-25T10:03:53.030699+09:00"
+  },
+  {
+    "ad_id": "1036947",
+    "prefix": "bi1472",
+    "url": "https://tvcf.co.kr/play/bi1472-1036947",
+    "card_title": "SK telecom요즘 AI [나 대신 전화 넘길 때] 쓰기 ①",
+    "onair": "12.16",
+    "registered_short": "12.24",
+    "brand": "SK telecom",
+    "campaign": null,
+    "registered_date": "2026-12-16",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variants": [
+      {
+        "ad_id": "1036948",
+        "url": "https://tvcf.co.kr/play/ai1483-1036948",
+        "brand": "SK telecom",
+        "campaign": null,
+        "card_title": "SK telecom요즘 AI [나 대신 전화 넘길 때] 쓰기 ②"
+      },
+      {
+        "ad_id": "1036949",
+        "url": "https://tvcf.co.kr/play/bi1494-1036949",
+        "brand": "SK telecom",
+        "campaign": null,
+        "card_title": "SK telecom요즘 AI [나 대신 진심 전할 때] 쓰기"
+      },
+      {
+        "ad_id": "1036950",
+        "url": "https://tvcf.co.kr/play/ai2505-1036950",
+        "brand": "SK telecom",
+        "campaign": null,
+        "card_title": "SK telecom요즘 AI [데이터 없이 전화·문자로] 쓰기"
+      }
+    ],
+    "variant_count": 4,
+    "collected_at": "2026-12-25T10:03:53.030703+09:00"
   },
   {
     "ad_id": "1036816",
@@ -13751,6 +13906,41 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-11-09T17:06:24.495163+09:00"
+  },
+  {
+    "ad_id": "1036965",
+    "prefix": "bi1652",
+    "url": "https://tvcf.co.kr/play/bi1652-1036965",
+    "card_title": "골프존골프존 레인지",
+    "onair": "11.01",
+    "registered_short": "12.24",
+    "brand": "골프존",
+    "campaign": null,
+    "registered_date": "2026-11-01",
+    "media_type": "디지털(인터넷)",
+    "main_category": "출판/교육/문화",
+    "sub_categories": [],
+    "advertiser": null,
+    "advertiser_code": null,
+    "advertiser_fallback": true,
+    "variants": [
+      {
+        "ad_id": "1036964",
+        "url": "https://tvcf.co.kr/play/ai1641-1036964",
+        "brand": "골프존",
+        "campaign": null,
+        "card_title": "골프존골프존 레인지"
+      },
+      {
+        "ad_id": "1036963",
+        "url": "https://tvcf.co.kr/play/bi1639-1036963",
+        "brand": "골프존",
+        "campaign": null,
+        "card_title": "골프존골프존레인지"
+      }
+    ],
+    "variant_count": 3,
+    "collected_at": "2026-12-25T10:03:53.030705+09:00"
   },
   {
     "ad_id": "1035072",

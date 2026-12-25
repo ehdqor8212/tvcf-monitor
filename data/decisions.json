@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T17:04:05.775184+09:00",
-  "count": 326,
-  "x_count": 1290,
+  "updated_at": "2026-12-25T10:03:53.120216+09:00",
+  "count": 327,
+  "x_count": 1294,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2203,6 +2203,13 @@
       "status": "maybe",
       "matched_name": "반다이남코엔터테인먼트코리아",
       "updated_at": "2026-12-24T10:02:42.881902+09:00",
+      "auto": true
+    },
+    "매일유업|maeil": {
+      "display_name": "매일유업 | Maeil",
+      "status": "maybe",
+      "matched_name": "매일유업",
+      "updated_at": "2026-12-25T10:03:53.114758+09:00",
       "auto": true
     }
   },
@@ -9898,6 +9905,30 @@
       "advertiser": "농협상호금융",
       "status": "x",
       "updated_at": "2026-12-24T17:04:05.768513+09:00",
+      "auto": true
+    },
+    "1036968": {
+      "advertiser": "에스에스지닷컴",
+      "status": "x",
+      "updated_at": "2026-12-25T10:03:53.106732+09:00",
+      "auto": true
+    },
+    "1036947": {
+      "advertiser": "SK telecom",
+      "status": "x",
+      "updated_at": "2026-12-25T10:03:53.108956+09:00",
+      "auto": true
+    },
+    "1036965": {
+      "advertiser": "골프존",
+      "status": "x",
+      "updated_at": "2026-12-25T10:03:53.111177+09:00",
+      "auto": true
+    },
+    "1036960": {
+      "advertiser": "카카오뱅크",
+      "status": "x",
+      "updated_at": "2026-12-25T10:03:53.113381+09:00",
       "auto": true
     }
   }
