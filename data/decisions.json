@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T10:03:53.120216+09:00",
+  "updated_at": "2026-12-25T17:04:51.809937+09:00",
   "count": 327,
-  "x_count": 1294,
+  "x_count": 1300,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9929,6 +9929,42 @@
       "advertiser": "카카오뱅크",
       "status": "x",
       "updated_at": "2026-12-25T10:03:53.113381+09:00",
+      "auto": true
+    },
+    "1037116": {
+      "advertiser": "세븐일레븐",
+      "status": "x",
+      "updated_at": "2026-12-25T17:04:51.788923+09:00",
+      "auto": true
+    },
+    "1037113": {
+      "advertiser": "세븐일레븐",
+      "status": "x",
+      "updated_at": "2026-12-25T17:04:51.791576+09:00",
+      "auto": true
+    },
+    "1037080": {
+      "advertiser": "쿠카 게임즈",
+      "status": "x",
+      "updated_at": "2026-12-25T17:04:51.794569+09:00",
+      "auto": true
+    },
+    "1037079": {
+      "advertiser": "제네시스 ",
+      "status": "x",
+      "updated_at": "2026-12-25T17:04:51.797812+09:00",
+      "auto": true
+    },
+    "1037075": {
+      "advertiser": "마이클 - 정비 예약 앱",
+      "status": "x",
+      "updated_at": "2026-12-25T17:04:51.800545+09:00",
+      "auto": true
+    },
+    "1036950": {
+      "advertiser": "SK telecom",
+      "status": "x",
+      "updated_at": "2026-12-25T17:04:51.803308+09:00",
       "auto": true
     }
   }
