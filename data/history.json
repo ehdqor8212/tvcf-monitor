@@ -452,6 +452,25 @@
     "collected_at": "2026-12-26T10:04:46.919061+09:00"
   },
   {
+    "ad_id": "1037125",
+    "prefix": "bi1258",
+    "url": "https://tvcf.co.kr/play/bi1258-1037125",
+    "card_title": "KT[모두의 AI I 이음큐브] 음식 레시피가 궁금할 때",
+    "onair": "12.22",
+    "registered_short": "12.25",
+    "brand": "KT",
+    "campaign": null,
+    "registered_date": "2026-12-22",
+    "media_type": "디지털(인터넷)",
+    "main_category": "정보통신",
+    "sub_categories": [],
+    "advertiser": "KT",
+    "advertiser_code": "C000001890",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-26T17:02:24.817330+09:00"
+  },
+  {
     "ad_id": "1037079",
     "prefix": "bi2797",
     "url": "https://tvcf.co.kr/play/bi2797-1037079",
@@ -618,6 +637,25 @@
     "advertiser_fallback": false,
     "variant_count": 1,
     "collected_at": "2026-12-24T17:04:05.681072+09:00"
+  },
+  {
+    "ad_id": "1036932",
+    "prefix": "ai1325",
+    "url": "https://tvcf.co.kr/play/ai1325-1036932",
+    "card_title": "메이킨 F내일 아침 화장실 예약 완료!",
+    "onair": "12.21",
+    "registered_short": "12.26",
+    "brand": "메이킨 F",
+    "campaign": null,
+    "registered_date": "2026-12-21",
+    "media_type": "공중파",
+    "main_category": "제약/의료/복지",
+    "sub_categories": [],
+    "advertiser": "명인제약",
+    "advertiser_code": "C000001224",
+    "advertiser_fallback": false,
+    "variant_count": 1,
+    "collected_at": "2026-12-26T17:02:24.817305+09:00"
   },
   {
     "ad_id": "1036927",

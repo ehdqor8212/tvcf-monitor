@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-26T10:04:46.918070+09:00",
-  "count": 6,
-  "count_total_before_dedup": 18,
+  "run_at": "2026-12-26T17:02:24.816474+09:00",
+  "count": 5,
+  "count_total_before_dedup": 5,
   "new_ads": [
     {
-      "ad_id": "1036927",
-      "prefix": "bi1279",
-      "url": "https://tvcf.co.kr/play/bi1279-1036927",
-      "card_title": "메이킨F내일 아침 화장실 준비 완료!",
+      "ad_id": "1036932",
+      "prefix": "ai1325",
+      "url": "https://tvcf.co.kr/play/ai1325-1036932",
+      "card_title": "메이킨 F내일 아침 화장실 예약 완료!",
       "onair": "12.21",
       "registered_short": "12.26",
-      "brand": "메이킨F",
+      "brand": "메이킨 F",
       "campaign": null,
       "registered_date": "2026-12-21",
       "media_type": "공중파",
@@ -37,89 +37,13 @@
       "advertiser": "종근당건강",
       "advertiser_code": "C000005426",
       "advertiser_fallback": false,
-      "variants": [
-        {
-          "ad_id": "1037152",
-          "url": "https://tvcf.co.kr/play/ai1528-1037152",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼멈출 수 없는 텐션의 비밀, 마침내 영지를 찾아온다!"
-        },
-        {
-          "ad_id": "1037150",
-          "url": "https://tvcf.co.kr/play/ai2506-1037150",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼홍삼 써서 안 먹는 이영지도 푹 빠진 맛있는 '그' 홍삼!"
-        },
-        {
-          "ad_id": "1037151",
-          "url": "https://tvcf.co.kr/play/bi1517-1037151",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼홍삼 써서 안 먹는 이영지도 푹 빠진 맛있는 '그' 홍삼!"
-        },
-        {
-          "ad_id": "1037149",
-          "url": "https://tvcf.co.kr/play/bi1495-1037149",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼신비복숭아 알지? 초당옥수수는? 그럼 피치홍삼은?"
-        },
-        {
-          "ad_id": "1037148",
-          "url": "https://tvcf.co.kr/play/ai1484-1037148",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼신비복숭아 알지? 초당옥수수는? 그럼 피치홍삼은?"
-        },
-        {
-          "ad_id": "1037147",
-          "url": "https://tvcf.co.kr/play/bi1473-1037147",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼에너지 충전용 홍삼 vs 맛으로 먹는 홍삼… 알고 보니 같은 거?"
-        },
-        {
-          "ad_id": "1037146",
-          "url": "https://tvcf.co.kr/play/ai1462-1037146",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼홍삼 써서 안 먹는 이영지도 푹 빠진 맛있는 '그' 홍삼!"
-        },
-        {
-          "ad_id": "1037145",
-          "url": "https://tvcf.co.kr/play/bi1451-1037145",
-          "brand": "홍삼당당 에너지스위치 피치홍삼",
-          "campaign": null,
-          "card_title": "홍삼당당 에너지스위치 피치홍삼멈출 수 없는 텐션의 비밀, 마침내 영지를 찾아온다!"
-        }
-      ],
-      "variant_count": 9
-    },
-    {
-      "ad_id": "1037131",
-      "prefix": "bi1315",
-      "url": "https://tvcf.co.kr/play/bi1315-1037131",
-      "card_title": "유한킴벌리 맘큐맘큐와 엄빠가 바라는 아기가 미리 귀띔해주는 세상",
-      "onair": "12.23",
-      "registered_short": "12.25",
-      "brand": "유한킴벌리 맘큐",
-      "campaign": null,
-      "registered_date": "2026-12-23",
-      "media_type": "디지털(인터넷)",
-      "main_category": "서비스/유통/레저",
-      "sub_categories": [],
-      "advertiser": "유한킴벌리",
-      "advertiser_code": "C000001344",
-      "advertiser_fallback": false,
       "variant_count": 1
     },
     {
-      "ad_id": "1037129",
-      "prefix": "bi1293",
-      "url": "https://tvcf.co.kr/play/bi1293-1037129",
-      "card_title": "KT[모두의 AI I 이음큐브] 정부에서 제공하는 신혼 부부 혜택이 궁금할 때",
+      "ad_id": "1037125",
+      "prefix": "bi1258",
+      "url": "https://tvcf.co.kr/play/bi1258-1037125",
+      "card_title": "KT[모두의 AI I 이음큐브] 음식 레시피가 궁금할 때",
       "onair": "12.22",
       "registered_short": "12.25",
       "brand": "KT",
@@ -131,71 +55,41 @@
       "advertiser": "KT",
       "advertiser_code": "C000001890",
       "advertiser_fallback": false,
-      "variants": [
-        {
-          "ad_id": "1037128",
-          "url": "https://tvcf.co.kr/play/ai1282-1037128",
-          "brand": "KT",
-          "campaign": null,
-          "card_title": "KT[모두의 AI I 이음큐브] 주말에 문 연 약국을 찾고 싶을 때"
-        },
-        {
-          "ad_id": "1037127",
-          "url": "https://tvcf.co.kr/play/bi1271-1037127",
-          "brand": "KT",
-          "campaign": null,
-          "card_title": "KT[모두의 AI I 이음큐브] 혼자 살기 좋은 집 찾을 때"
-        },
-        {
-          "ad_id": "1037125",
-          "url": "https://tvcf.co.kr/play/bi1258-1037125",
-          "brand": "KT",
-          "campaign": null,
-          "card_title": "KT[모두의 AI I 이음큐브] 음식 레시피가 궁금할 때"
-        },
-        {
-          "ad_id": "1037124",
-          "url": "https://tvcf.co.kr/play/ai1247-1037124",
-          "brand": "KT",
-          "campaign": null,
-          "card_title": "KT[모두의 AI I 이음큐브] 오늘 주요 뉴스들이 궁금할 때"
-        }
-      ],
-      "variant_count": 5
+      "variant_count": 1
     },
     {
-      "ad_id": "1037117",
-      "prefix": "bi1179",
-      "url": "https://tvcf.co.kr/play/bi1179-1037117",
-      "card_title": "일리윤일리윤 멀티베리어 페이셜 리페어 크림",
+      "ad_id": "1037078",
+      "prefix": "ai2786",
+      "url": "https://tvcf.co.kr/play/ai2786-1037078",
+      "card_title": "FC 온라인구단주님은 몰랐던 아일릿의 스카우터 데뷔 비하인드.zip",
       "onair": "12.23",
       "registered_short": "12.25",
-      "brand": "일리윤",
+      "brand": "FC 온라인",
       "campaign": null,
       "registered_date": "2026-12-23",
-      "media_type": "디지털(인터넷)",
-      "main_category": "화장품",
+      "media_type": "메이킹",
+      "main_category": "전기전자",
       "sub_categories": [],
-      "advertiser": "아모레 퍼시픽 ",
-      "advertiser_code": "C000016084",
+      "advertiser": "넥슨",
+      "advertiser_code": "C000010247",
       "advertiser_fallback": false,
       "variant_count": 1
     },
     {
-      "ad_id": "1036958",
-      "prefix": "ai1584",
-      "url": "https://tvcf.co.kr/play/ai1584-1036958",
-      "card_title": "카카오뱅크더 잘 쓰는 사람들",
+      "ad_id": "1036961",
+      "prefix": "bi1617",
+      "url": "https://tvcf.co.kr/play/bi1617-1036961",
+      "card_title": "현대자동차The new SANTA FE │ 유용함으로 일상을 새롭게 (Full)",
       "onair": "12.17",
       "registered_short": "12.24",
-      "brand": "카카오뱅크",
+      "brand": "현대자동차",
       "campaign": null,
       "registered_date": "2026-12-17",
-      "media_type": "공중파",
-      "main_category": "금융/보험",
+      "media_type": "디지털(인터넷)",
+      "main_category": "",
       "sub_categories": [],
-      "advertiser": "카카오뱅크",
-      "advertiser_code": "C000161679",
+      "advertiser": "현대자동차",
+      "advertiser_code": "C000001480",
       "advertiser_fallback": false,
       "variant_count": 1
     }
