@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T17:04:51.809937+09:00",
+  "updated_at": "2026-12-26T10:04:46.976598+09:00",
   "count": 327,
-  "x_count": 1300,
+  "x_count": 1301,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -9965,6 +9965,12 @@
       "advertiser": "SK telecom",
       "status": "x",
       "updated_at": "2026-12-25T17:04:51.803308+09:00",
+      "auto": true
+    },
+    "1036958": {
+      "advertiser": "카카오뱅크",
+      "status": "x",
+      "updated_at": "2026-12-26T10:04:46.972123+09:00",
       "auto": true
     }
   }
