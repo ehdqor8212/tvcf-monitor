@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T10:02:52.723885+09:00",
-  "count": 327,
-  "x_count": 1303,
+  "updated_at": "2026-12-28T17:04:47.159576+09:00",
+  "count": 328,
+  "x_count": 1312,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -2210,6 +2210,13 @@
       "status": "maybe",
       "matched_name": "매일유업",
       "updated_at": "2026-12-25T10:03:53.114758+09:00",
+      "auto": true
+    },
+    "한국맥도날드": {
+      "display_name": "한국맥도날드",
+      "status": "o",
+      "matched_name": "한국맥도날드",
+      "updated_at": "2026-12-28T17:04:47.141781+09:00",
       "auto": true
     }
   },
@@ -9983,6 +9990,60 @@
       "advertiser": "대한민국정부",
       "status": "x",
       "updated_at": "2026-12-28T10:02:52.719912+09:00",
+      "auto": true
+    },
+    "1037397": {
+      "advertiser": "gs칼텍스",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.139073+09:00",
+      "auto": true
+    },
+    "1037396": {
+      "advertiser": "인천광역시",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.140972+09:00",
+      "auto": true
+    },
+    "1037395": {
+      "advertiser": "BIGHIT MUSIC",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.143620+09:00",
+      "auto": true
+    },
+    "1037223": {
+      "advertiser": "헥토헬스케어",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.145540+09:00",
+      "auto": true
+    },
+    "1037222": {
+      "advertiser": "헥토헬스케어",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.147388+09:00",
+      "auto": true
+    },
+    "1037220": {
+      "advertiser": "헥토헬스케어",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.149249+09:00",
+      "auto": true
+    },
+    "1037219": {
+      "advertiser": "국가보훈부",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.151071+09:00",
+      "auto": true
+    },
+    "1036954": {
+      "advertiser": "지식재산처",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.152895+09:00",
+      "auto": true
+    },
+    "1037100": {
+      "advertiser": "엘리하이",
+      "status": "x",
+      "updated_at": "2026-12-28T17:04:47.154725+09:00",
       "auto": true
     }
   }
