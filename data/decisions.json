@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T17:04:47.159576+09:00",
+  "updated_at": "2026-12-29T10:04:59.799224+09:00",
   "count": 328,
-  "x_count": 1312,
+  "x_count": 1320,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -10044,6 +10044,54 @@
       "advertiser": "엘리하이",
       "status": "x",
       "updated_at": "2026-12-28T17:04:47.154725+09:00",
+      "auto": true
+    },
+    "1037437": {
+      "advertiser": "드림게임즈",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.783693+09:00",
+      "auto": true
+    },
+    "1036810": {
+      "advertiser": "그라인딩기어게임즈",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.785347+09:00",
+      "auto": true
+    },
+    "1037267": {
+      "advertiser": "한국자산관리공사",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.786988+09:00",
+      "auto": true
+    },
+    "1037264": {
+      "advertiser": "새출발기금",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.788628+09:00",
+      "auto": true
+    },
+    "1037258": {
+      "advertiser": "에스에스지닷컴",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.790267+09:00",
+      "auto": true
+    },
+    "1037232": {
+      "advertiser": "쿠카 게임즈",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.791918+09:00",
+      "auto": true
+    },
+    "1037233": {
+      "advertiser": "쿠카 게임즈",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.793584+09:00",
+      "auto": true
+    },
+    "1037231": {
+      "advertiser": "쿠카 게임즈",
+      "status": "x",
+      "updated_at": "2026-12-29T10:04:59.795215+09:00",
       "auto": true
     }
   }
