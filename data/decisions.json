@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T10:02:10.985757+09:00",
+  "updated_at": "2026-12-30T17:02:51.131434+09:00",
   "count": 328,
-  "x_count": 1322,
+  "x_count": 1325,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -10104,6 +10104,24 @@
       "advertiser": "비상교육",
       "status": "x",
       "updated_at": "2026-12-30T10:02:10.980749+09:00",
+      "auto": true
+    },
+    "1037393": {
+      "advertiser": "카카오뱅크",
+      "status": "x",
+      "updated_at": "2026-12-30T17:02:51.119441+09:00",
+      "auto": true
+    },
+    "1037387": {
+      "advertiser": "코지위",
+      "status": "x",
+      "updated_at": "2026-12-30T17:02:51.122139+09:00",
+      "auto": true
+    },
+    "1037271": {
+      "advertiser": "넷플릭스서비시스코리아",
+      "status": "x",
+      "updated_at": "2026-12-30T17:02:51.124829+09:00",
       "auto": true
     }
   }
