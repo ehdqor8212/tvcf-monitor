@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T10:02:47.638112+09:00",
+  "updated_at": "2026-12-31T17:04:05.680247+09:00",
   "count": 328,
-  "x_count": 1328,
+  "x_count": 1335,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -10140,6 +10140,48 @@
       "advertiser": "오늘수거",
       "status": "x",
       "updated_at": "2026-12-31T10:02:47.633826+09:00",
+      "auto": true
+    },
+    "1037457": {
+      "advertiser": "KG모빌리티",
+      "status": "x",
+      "updated_at": "2026-12-31T17:04:05.659330+09:00",
+      "auto": true
+    },
+    "1037456": {
+      "advertiser": "KG모빌리티",
+      "status": "x",
+      "updated_at": "2026-12-31T17:04:05.661844+09:00",
+      "auto": true
+    },
+    "1037455": {
+      "advertiser": "KG모빌리티",
+      "status": "x",
+      "updated_at": "2026-12-31T17:04:05.664235+09:00",
+      "auto": true
+    },
+    "1037448": {
+      "advertiser": "국가보훈부",
+      "status": "x",
+      "updated_at": "2026-12-31T17:04:05.666636+09:00",
+      "auto": true
+    },
+    "1037446": {
+      "advertiser": "유니세프",
+      "status": "x",
+      "updated_at": "2026-12-31T17:04:05.669138+09:00",
+      "auto": true
+    },
+    "1037445": {
+      "advertiser": "oppo",
+      "status": "x",
+      "updated_at": "2026-12-31T17:04:05.671673+09:00",
+      "auto": true
+    },
+    "1037503": {
+      "advertiser": "하우스오브낭만",
+      "status": "x",
+      "updated_at": "2026-12-31T17:04:05.674211+09:00",
       "auto": true
     }
   }
