@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T17:02:51.131434+09:00",
+  "updated_at": "2026-12-31T10:02:47.638112+09:00",
   "count": 328,
-  "x_count": 1325,
+  "x_count": 1328,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -10122,6 +10122,24 @@
       "advertiser": "넷플릭스서비시스코리아",
       "status": "x",
       "updated_at": "2026-12-30T17:02:51.124829+09:00",
+      "auto": true
+    },
+    "1037519": {
+      "advertiser": "위비스",
+      "status": "x",
+      "updated_at": "2026-12-31T10:02:47.630814+09:00",
+      "auto": true
+    },
+    "1037435": {
+      "advertiser": "SPC그룹",
+      "status": "x",
+      "updated_at": "2026-12-31T10:02:47.632323+09:00",
+      "auto": true
+    },
+    "1037431": {
+      "advertiser": "오늘수거",
+      "status": "x",
+      "updated_at": "2026-12-31T10:02:47.633826+09:00",
       "auto": true
     }
   }
