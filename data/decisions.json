@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T17:01:16.693078+09:00",
+  "updated_at": "2027-01-02T10:03:16.212484+09:00",
   "count": 328,
-  "x_count": 1337,
+  "x_count": 1339,
   "decisions": {
     "하이트진로": {
       "display_name": "하이트진로",
@@ -10194,6 +10194,18 @@
       "advertiser": "TEAMWINTER.CN&ICE",
       "status": "x",
       "updated_at": "2027-01-01T17:01:16.689433+09:00",
+      "auto": true
+    },
+    "1037515": {
+      "advertiser": "비상교육",
+      "status": "x",
+      "updated_at": "2027-01-02T10:03:16.205929+09:00",
+      "auto": true
+    },
+    "1037504": {
+      "advertiser": "대한민국정부",
+      "status": "x",
+      "updated_at": "2027-01-02T10:03:16.207821+09:00",
       "auto": true
     }
   }
